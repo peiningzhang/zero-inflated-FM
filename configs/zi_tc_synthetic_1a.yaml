@@ -1,0 +1,15 @@
+dataset: synthetic
+n_samples: 20000
+x_dim: 8
+seed: 42
+stage: "1a"
+n_positive_bins: 4
+hidden: 128
+lr: 0.001
+epochs: 80
+batch_size: 256
+lambda_low: 1.0
+lambda_high: 1.0
+lambda_zero: 1.0
+run_dir: runs/zi_tabcascade/synthetic_1a
+device: cuda

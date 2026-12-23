@@ -1,0 +1,15 @@
+branch: cond_residual
+dataset: fremtpl2
+method: zifm
+batch_size: 2048
+moment_epochs: 10
+epochs: 40
+lr: 0.001
+hidden: 256
+tail_scale: 2.0
+lambda_gate: 1.0
+lambda_cfm: 1.0
+seed: 42
+sample_steps: 50
+device: cuda
+run_dir: runs/branches/cond_residual_fremtpl2

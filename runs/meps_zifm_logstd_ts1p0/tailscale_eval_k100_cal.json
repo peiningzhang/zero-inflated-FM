@@ -1,0 +1,44 @@
+{
+  "method": "zifm",
+  "run_dir": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/meps_zifm_logstd_ts1p0",
+  "zifm_arch": "baseline",
+  "log_transform": {
+    "tail_scale": 1.0,
+    "mu": 7.735147764342488,
+    "sigma": 1.7526120593391294,
+    "standardized": true
+  },
+  "use_calibration": true,
+  "calibration_method": "isotonic",
+  "by_k": {
+    "100": {
+      "K": 100.0,
+      "n_test": 3365.0,
+      "mean_rmse": 23705.910149159008,
+      "mean_mae": 9091.638671875,
+      "median_rmse": 24143.05763568484,
+      "median_mae": 7094.6220703125,
+      "one_shot_rmse": 31298.543863892453,
+      "one_shot_mae": 11426.646484375,
+      "quantile_mae_q50": 7094.6220703125,
+      "quantile_mae_q90": 16644.685546875,
+      "quantile_mae_q95": 26998.646484375,
+      "quantile_mae_q99": 65841.328125,
+      "zero_mass_error_pooled": 0.010891530460624077,
+      "subgroup_zero_mass_error": NaN,
+      "zero_mass_error_per_unit": 0.2092630014858841,
+      "zero_brier_per_unit": 0.11084781575037146,
+      "gate_brier": 0.10999874650741069,
+      "gate_zero_mass_error": 0.010330447089618944,
+      "p0_pred_gate": 0.14747044444084167,
+      "p0_true": 0.15780089153046062,
+      "p0_pred_sample": 0.14690936106983654,
+      "positive_wasserstein": 495.7018370632739,
+      "marginal_quantile_error": 1889.7889709472656,
+      "positive_tail_quantile_error": 2363.1888020833335,
+      "total_sampling_sec": 0.7046128190122545,
+      "sec_per_draw": 2.0939459703187356e-06,
+      "zifm_arch": "baseline"
+    }
+  }
+}

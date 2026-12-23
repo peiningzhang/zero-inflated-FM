@@ -1,0 +1,16 @@
+# Rank-2 sweep trial for comparison
+dataset: meps
+method: zifm
+max_samples: null
+batch_size: 512
+epochs: 200
+lr: 0.001
+hidden: 512
+seed: 42
+sample_steps: 50
+log_positive: true
+tail_scale: 1.0
+lambda_gate: 1.5
+lambda_cfm: 1.5
+device: cuda
+run_dir: runs/sweep_meps/e200_h512_lg15_lc15

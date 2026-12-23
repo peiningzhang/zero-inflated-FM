@@ -1,0 +1,11 @@
+batch_size: 512
+dataset: meps
+device: cuda
+epochs: 120
+eval_k: 50
+hidden: 128
+lr: 0.001
+n_positive_bins: 4
+run_dir: runs/zi_tabcascade/meps_1a
+seed: 42
+stage: 1a

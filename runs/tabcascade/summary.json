@@ -1,0 +1,74 @@
+[
+  {
+    "dataset": "nmes",
+    "seed": 0,
+    "encoder": "gmm",
+    "n_train": 3083,
+    "n_cat_features": 9,
+    "n_num_features": 10,
+    "detection_score": 0.31404808721220556,
+    "detection_score_per_fold": null,
+    "runtime": {
+      "data_s": 0.22,
+      "train_s": 496.25,
+      "gen_s": 0.58,
+      "eval_s": 36.87,
+      "total_s": 534.01
+    },
+    "config": {
+      "encoder": "gmm",
+      "num_steps_train": 30000,
+      "k_max": 10,
+      "max_depth": 8,
+      "missing_mechanism": null
+    }
+  },
+  {
+    "dataset": "credit_g",
+    "seed": 0,
+    "encoder": "gmm",
+    "n_train": 700,
+    "n_cat_features": 14,
+    "n_num_features": 7,
+    "detection_score": 1.0,
+    "detection_score_per_fold": null,
+    "runtime": {
+      "data_s": 0.07,
+      "train_s": 469.98,
+      "gen_s": 0.56,
+      "eval_s": 0.06,
+      "total_s": 470.76
+    },
+    "config": {
+      "encoder": "gmm",
+      "num_steps_train": 30000,
+      "k_max": 10,
+      "max_depth": 8,
+      "missing_mechanism": null
+    }
+  },
+  {
+    "dataset": "phoneme",
+    "seed": 0,
+    "encoder": "gmm",
+    "n_train": 3782,
+    "n_cat_features": 1,
+    "n_num_features": 5,
+    "detection_score": 0.734875633011113,
+    "detection_score_per_fold": null,
+    "runtime": {
+      "data_s": 0.08,
+      "train_s": 462.3,
+      "gen_s": 0.53,
+      "eval_s": 8.46,
+      "total_s": 471.44
+    },
+    "config": {
+      "encoder": "gmm",
+      "num_steps_train": 30000,
+      "k_max": 10,
+      "max_depth": 8,
+      "missing_mechanism": null
+    }
+  }
+]

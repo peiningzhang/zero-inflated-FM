@@ -1,0 +1,71 @@
+{
+  "w_dist_selected": 0.4,
+  "selection_rule": "feasible_rmse_min_tail",
+  "selection_data_split": "validation",
+  "test_used_for_w_selection": false,
+  "test_used_for_f1_threshold": false,
+  "f1_threshold_split": "validation",
+  "max_w_dist": 0.4,
+  "val_grid_size": 17,
+  "val_w_grid": [
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3,
+    0.325,
+    0.35,
+    0.375,
+    0.4
+  ],
+  "fixed_test_config": {
+    "K": 200,
+    "cond_steps": 50,
+    "dist_steps": 20,
+    "blend_mode": "draw_split",
+    "w_dist": 0.4,
+    "seeds": [
+      42,
+      142,
+      242,
+      342,
+      442
+    ],
+    "zero_gate": "cond_residual gate + cond_residual gate_calibration.json",
+    "positive_paths": "draw_split: last round(w_dist*K) draws from dist_ft FM, rest cond_residual FM"
+  },
+  "implementation_refs": {
+    "draw_split": "src/zifm/hybrid_conservative.py::blend_cached_samples (mode=draw_split)",
+    "shared_gate": "src/zifm/hybrid_conservative.py::sample_hybrid_positive_cache uses cond gate p0",
+    "w_selection": "scripts/fit_hybrid_conservative.py on validation only"
+  },
+  "calibration_source": "runs/branches/hybrid_conservative/hybrid_calibration.json",
+  "notes": [
+    "hybrid and cond_residual gate metrics should match (same p0); positive metrics differ.",
+    "p0_pred_sample is diagnostic only in unified eval."
+  ],
+  "eval_protocol": {
+    "zero_label": "1[y == 0]",
+    "zero_score": "gate p0(x) calibrated",
+    "f1_threshold_split": "validation only",
+    "hybrid_w_dist": 0.4,
+    "hybrid_selection": "feasible_rmse_min_tail",
+    "hybrid_calibration_path": "runs/branches/hybrid_conservative/hybrid_calibration.json",
+    "seeds": [
+      42,
+      142,
+      242,
+      342,
+      442
+    ],
+    "k_main": 200
+  }
+}

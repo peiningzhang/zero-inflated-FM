@@ -1,0 +1,7 @@
+csv_file: 'meps.csv'
+task: 'regression'
+target_is_int: True
+target: 'TOTEXP22'
+cat_features: ['SEX', 'RACEV1X', 'POVCAT22', 'INSCOV22', 'REGION22']
+cont_features: []
+int_features: ['AGE22X']

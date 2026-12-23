@@ -1,0 +1,23 @@
+# ZIFM positive-FM transplant: stage-2 dual-tail buckets on low-res, ZIFM FM on high-res.
+dataset: meps
+seed: 42
+stage: "2"
+n_positive_bins: 4
+encoder: mlp
+hidden: 128
+h_dim: 128
+highres_backend: zifm
+zifm_hidden: 256
+log_positive: true
+tail_scale: 2.0
+zifm_condition_mode: x_only
+lr: 0.0005
+epochs: 180
+batch_size: 512
+lambda_low: 1.0
+lambda_high: 1.0
+run_dir: runs/zi_tabcascade/zifm_fm_dualtail
+device: cuda
+eval_k: 100
+k_values: [100, 200]
+sample_steps: 50

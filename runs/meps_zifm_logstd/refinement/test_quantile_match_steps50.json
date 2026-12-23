@@ -1,0 +1,87 @@
+{
+  "run_dir": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/meps_zifm_logstd",
+  "sample_steps": 50,
+  "target_refinement": {
+    "method": "quantile_match",
+    "a": 1.0,
+    "b": 0.0,
+    "breakpoints": null,
+    "segment_a": null,
+    "segment_b": null,
+    "sample_quantiles": [
+      0.06811911013116267,
+      1.3299692124608455,
+      1.6325265337297354,
+      2.166721054200643
+    ],
+    "target_quantiles": [
+      0.007666514347167154,
+      1.3193721341915348,
+      1.6519220834776338,
+      2.186216512980933
+    ],
+    "match_levels": [
+      0.5,
+      0.9,
+      0.95,
+      0.99
+    ]
+  },
+  "use_calibration": true,
+  "by_k": {
+    "100": {
+      "K": 100.0,
+      "n_test": 3365.0,
+      "mean_rmse": 23644.857707332478,
+      "mean_mae": 9018.3681640625,
+      "median_rmse": 24136.932033711328,
+      "median_mae": 7350.5810546875,
+      "one_shot_rmse": 27604.690615908014,
+      "one_shot_mae": 10648.0380859375,
+      "quantile_mae_q50": 7350.5810546875,
+      "quantile_mae_q90": 16862.494140625,
+      "quantile_mae_q95": 27440.091796875,
+      "quantile_mae_q99": 54839.421875,
+      "zero_mass_error_pooled": 0.010686478454680542,
+      "subgroup_zero_mass_error": NaN,
+      "zero_mass_error_per_unit": 0.20838038632986627,
+      "zero_brier_per_unit": 0.10987364041604754,
+      "gate_brier": 0.10999874650741069,
+      "gate_zero_mass_error": 0.010330447089618944,
+      "p0_pred_gate": 0.14747044444084167,
+      "p0_true": 0.15780089153046062,
+      "p0_pred_sample": 0.14711441307578008,
+      "positive_wasserstein": 1780.5352104011608,
+      "marginal_quantile_error": 2742.2371826171875,
+      "positive_tail_quantile_error": 2501.7708333333335,
+      "total_sampling_sec": 0.7040119569282979
+    },
+    "200": {
+      "K": 200.0,
+      "n_test": 3365.0,
+      "mean_rmse": 23596.634336277704,
+      "mean_mae": 8982.3603515625,
+      "median_rmse": 24141.8633912132,
+      "median_mae": 7328.43603515625,
+      "one_shot_rmse": 28455.760471300007,
+      "one_shot_mae": 11170.5009765625,
+      "quantile_mae_q50": 7328.43603515625,
+      "quantile_mae_q90": 16814.4765625,
+      "quantile_mae_q95": 27637.896484375,
+      "quantile_mae_q99": 59779.453125,
+      "zero_mass_error_pooled": 0.010341753343239224,
+      "subgroup_zero_mass_error": NaN,
+      "zero_mass_error_per_unit": 0.20910549777117385,
+      "zero_brier_per_unit": 0.11003115898959882,
+      "gate_brier": 0.10999874650741069,
+      "gate_zero_mass_error": 0.010330447089618944,
+      "p0_pred_gate": 0.14747044444084167,
+      "p0_true": 0.15780089153046062,
+      "p0_pred_sample": 0.1474591381872214,
+      "positive_wasserstein": 1760.789945321683,
+      "marginal_quantile_error": 2717.7176513671875,
+      "positive_tail_quantile_error": 2486.9876302083335,
+      "total_sampling_sec": 1.043552489951253
+    }
+  }
+}

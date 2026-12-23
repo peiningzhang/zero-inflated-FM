@@ -1,0 +1,15 @@
+dataset: meps
+method: zifm
+max_samples: null
+batch_size: 512
+epochs: 80
+lr: 0.001
+hidden: 256
+log_positive: true
+tail_scale: 1.0
+lambda_gate: 1.0
+lambda_cfm: 1.0
+seed: 42
+sample_steps: 50
+device: cuda
+run_dir: runs/meps_zifm

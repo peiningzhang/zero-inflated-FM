@@ -1,0 +1,192 @@
+{
+  "name": "fold3_seed1042",
+  "k": 1000,
+  "metrics": {
+    "flow": {
+      "crps": {
+        "mean": 5511.822471130851,
+        "std_sampling": 3.9677436538402016
+      },
+      "pinball_q50": {
+        "mean": 3366.427023810932,
+        "std_sampling": 1.6208800642094574
+      },
+      "pinball_q90": {
+        "mean": 3701.2078498717065,
+        "std_sampling": 11.509240555003386
+      },
+      "pinball_q95": {
+        "mean": 3075.2925342303965,
+        "std_sampling": 13.214259574873976
+      },
+      "pinball_q99": {
+        "mean": 1834.8255678415492,
+        "std_sampling": 21.515148991321844
+      },
+      "rmse": {
+        "mean": 29210.298592823186,
+        "std_sampling": 280.8914833664231
+      },
+      "mae": {
+        "mean": 11187.912326168098,
+        "std_sampling": 72.58161007468586
+      },
+      "positive_component_crps": {
+        "mean": 6293.26763154858,
+        "std_sampling": 5.3346373612576725
+      },
+      "positive_component_pinball_q50": {
+        "mean": 3860.079587399168,
+        "std_sampling": 1.5257913453309322
+      },
+      "positive_component_pinball_q90": {
+        "mean": 4178.802884451316,
+        "std_sampling": 13.523888730876749
+      },
+      "positive_component_pinball_q95": {
+        "mean": 3486.233546054113,
+        "std_sampling": 13.652871555567524
+      },
+      "positive_component_pinball_q99": {
+        "mean": 2065.7494746661914,
+        "std_sampling": 26.29836883139238
+      },
+      "positive_w1_pooled": {
+        "mean": 4666.468028278144,
+        "std_sampling": 63.76487015315864
+      },
+      "tail_quantile_error_pooled": {
+        "mean": 27977.988572916605,
+        "std_sampling": 132.53323412632102
+      },
+      "positive_path_clipped_zero_fraction": {
+        "mean": 5.341061078912171e-05,
+        "std_sampling": 1.4836880331960521e-06
+      }
+    },
+    "gaussian": {
+      "crps": {
+        "mean": 5471.972898077108,
+        "std_sampling": 2.9062891190465776
+      },
+      "pinball_q50": {
+        "mean": 3356.181661288567,
+        "std_sampling": 1.300353326256581
+      },
+      "pinball_q90": {
+        "mean": 3659.3277635809072,
+        "std_sampling": 8.582825801045649
+      },
+      "pinball_q95": {
+        "mean": 2964.440828952955,
+        "std_sampling": 15.722982465722254
+      },
+      "pinball_q99": {
+        "mean": 1647.9792588186974,
+        "std_sampling": 8.746645137945253
+      },
+      "rmse": {
+        "mean": 27751.645845170355,
+        "std_sampling": 5.731578525591932
+      },
+      "mae": {
+        "mean": 9216.515034062386,
+        "std_sampling": 13.793648059913235
+      },
+      "positive_component_crps": {
+        "mean": 6245.701664990796,
+        "std_sampling": 4.0001558298035125
+      },
+      "positive_component_pinball_q50": {
+        "mean": 3850.8771253577775,
+        "std_sampling": 1.273977723920594
+      },
+      "positive_component_pinball_q90": {
+        "mean": 4119.4024690055885,
+        "std_sampling": 8.752748815071874
+      },
+      "positive_component_pinball_q95": {
+        "mean": 3329.592864579615,
+        "std_sampling": 18.487888748106165
+      },
+      "positive_component_pinball_q99": {
+        "mean": 1855.111731280926,
+        "std_sampling": 12.358959711761868
+      },
+      "positive_w1_pooled": {
+        "mean": 1930.4623103358922,
+        "std_sampling": 7.121830665678451
+      },
+      "tail_quantile_error_pooled": {
+        "mean": 16622.132098958256,
+        "std_sampling": 101.01184284381088
+      },
+      "positive_path_clipped_zero_fraction": {
+        "mean": 4.074899687917967e-05,
+        "std_sampling": 2.302623541438562e-06
+      }
+    },
+    "empirical": {
+      "crps": {
+        "mean": 5463.20386725874,
+        "std_sampling": 2.7821098875968397
+      },
+      "pinball_q50": {
+        "mean": 3356.4853334316335,
+        "std_sampling": 1.3026771657220009
+      },
+      "pinball_q90": {
+        "mean": 3645.9118884842524,
+        "std_sampling": 7.841754092817084
+      },
+      "pinball_q95": {
+        "mean": 2929.1537674927367,
+        "std_sampling": 13.368183548243207
+      },
+      "pinball_q99": {
+        "mean": 1593.6960571016127,
+        "std_sampling": 13.596365455880138
+      },
+      "rmse": {
+        "mean": 27669.35771088265,
+        "std_sampling": 4.504949866389701
+      },
+      "mae": {
+        "mean": 8886.036151428692,
+        "std_sampling": 13.963002542658336
+      },
+      "positive_component_crps": {
+        "mean": 6235.284622554153,
+        "std_sampling": 3.7734722539059815
+      },
+      "positive_component_pinball_q50": {
+        "mean": 3850.298458723424,
+        "std_sampling": 1.2908326433242179
+      },
+      "positive_component_pinball_q90": {
+        "mean": 4104.152269171599,
+        "std_sampling": 7.728190439465518
+      },
+      "positive_component_pinball_q95": {
+        "mean": 3287.4621616614204,
+        "std_sampling": 15.68740851991643
+      },
+      "positive_component_pinball_q99": {
+        "mean": 1791.1288976284304,
+        "std_sampling": 17.087977649712155
+      },
+      "positive_w1_pooled": {
+        "mean": 1414.4246635149211,
+        "std_sampling": 7.150764419148234
+      },
+      "tail_quantile_error_pooled": {
+        "mean": 11093.602656249936,
+        "std_sampling": 91.99907520598936
+      },
+      "positive_path_clipped_zero_fraction": {
+        "mean": 0.0003630405706642889,
+        "std_sampling": 1.2000860823391461e-05
+      }
+    }
+  }
+}

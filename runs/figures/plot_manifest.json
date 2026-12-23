@@ -1,0 +1,12 @@
+{
+  "figures": [
+    "quantile_error_curves.png",
+    "zero_calibration.png",
+    "rmse_vs_k.png",
+    "positive_density.png",
+    "tail_qq_calibrated.png",
+    "trial_comparison_bars.png"
+  ],
+  "primary_trial": "e120_tail20 (best dist.)",
+  "K_plots": 50
+}

@@ -1,0 +1,6 @@
+{
+  "method": "inference_scale",
+  "training_tail_scale": 2.0,
+  "inference_tail_scale": 2.0,
+  "positive_multiplier": 1.04
+}

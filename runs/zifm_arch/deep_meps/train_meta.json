@@ -1,0 +1,728 @@
+{
+  "method": "zifm",
+  "dataset": "meps",
+  "train_zero_rate": 0.15145532131711356,
+  "val_zero_rate": 0.14294205052005943,
+  "history": [
+    {
+      "gate_loss": 0.4184587542782634,
+      "cfm_loss": 12.6666133678929,
+      "epoch": 1,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3639919083423352,
+      "cfm_loss": 3.6487982102423198,
+      "epoch": 2,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.36089208715281346,
+      "cfm_loss": 3.2509785776616327,
+      "epoch": 3,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3576909711437463,
+      "cfm_loss": 3.005841169696835,
+      "epoch": 4,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35628012642686696,
+      "cfm_loss": 2.907476698879254,
+      "epoch": 5,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35649756492645784,
+      "cfm_loss": 2.872885589333569,
+      "epoch": 6,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3546348726621867,
+      "cfm_loss": 2.7918376595675887,
+      "epoch": 7,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3544095096546528,
+      "cfm_loss": 2.764207631552662,
+      "epoch": 8,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.353525862013274,
+      "cfm_loss": 2.7827130525205237,
+      "epoch": 9,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35169748481607205,
+      "cfm_loss": 2.732990416073737,
+      "epoch": 10,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3524353385966231,
+      "cfm_loss": 2.746497173368851,
+      "epoch": 11,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35292447852022396,
+      "cfm_loss": 2.6903669640225414,
+      "epoch": 12,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3534474075106282,
+      "cfm_loss": 2.6495815489627885,
+      "epoch": 13,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35157242370262226,
+      "cfm_loss": 2.7082693173728787,
+      "epoch": 14,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35282516545926257,
+      "cfm_loss": 2.6171292558945436,
+      "epoch": 15,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3516705297704761,
+      "cfm_loss": 2.5853803833232063,
+      "epoch": 16,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3510551873638891,
+      "cfm_loss": 2.551283535839805,
+      "epoch": 17,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35139325038467,
+      "cfm_loss": 2.5661363628410045,
+      "epoch": 18,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3515839006014595,
+      "cfm_loss": 2.499491520531124,
+      "epoch": 19,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35031509113937387,
+      "cfm_loss": 2.587185482334676,
+      "epoch": 20,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3516761977580253,
+      "cfm_loss": 2.596128072338373,
+      "epoch": 21,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35113758423109587,
+      "cfm_loss": 2.6050829554992028,
+      "epoch": 22,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3516758925770052,
+      "cfm_loss": 2.5180746639817317,
+      "epoch": 23,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3514289970906948,
+      "cfm_loss": 2.563382701231153,
+      "epoch": 24,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3503839911040163,
+      "cfm_loss": 2.549104851344977,
+      "epoch": 25,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.35039106789238705,
+      "cfm_loss": 2.5472295378569654,
+      "epoch": 26,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34895894870956373,
+      "cfm_loss": 2.5358077130434005,
+      "epoch": 27,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34935886612493333,
+      "cfm_loss": 2.5989897605697254,
+      "epoch": 28,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3493148904018786,
+      "cfm_loss": 2.499269090133992,
+      "epoch": 29,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34951964428634236,
+      "cfm_loss": 2.524563775534205,
+      "epoch": 30,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34839933496031456,
+      "cfm_loss": 2.5274151289024958,
+      "epoch": 31,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34925949160486763,
+      "cfm_loss": 2.5199226607532914,
+      "epoch": 32,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3483186753743257,
+      "cfm_loss": 2.549610682334363,
+      "epoch": 33,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34915279211584044,
+      "cfm_loss": 2.6732413843630014,
+      "epoch": 34,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34859914608946513,
+      "cfm_loss": 2.6271476559590083,
+      "epoch": 35,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.348206724333054,
+      "cfm_loss": 2.5482118811229864,
+      "epoch": 36,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3477205011383165,
+      "cfm_loss": 2.559924230356291,
+      "epoch": 37,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3486274382231547,
+      "cfm_loss": 2.5432965615002048,
+      "epoch": 38,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3479620526948633,
+      "cfm_loss": 2.546523293342782,
+      "epoch": 39,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3478160341900858,
+      "cfm_loss": 2.5544842078225507,
+      "epoch": 40,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.348971544069573,
+      "cfm_loss": 2.587010226457121,
+      "epoch": 41,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3470588142014212,
+      "cfm_loss": 2.5312197086925106,
+      "epoch": 42,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3478727757012067,
+      "cfm_loss": 2.532448695151033,
+      "epoch": 43,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34743933616819733,
+      "cfm_loss": 2.497282768554668,
+      "epoch": 44,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34720692803097275,
+      "cfm_loss": 2.5397770655063314,
+      "epoch": 45,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3466327084237531,
+      "cfm_loss": 2.561891345338194,
+      "epoch": 46,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34736196347789605,
+      "cfm_loss": 2.495116276343486,
+      "epoch": 47,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3466723977524827,
+      "cfm_loss": 2.485232312317434,
+      "epoch": 48,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34676367438307965,
+      "cfm_loss": 2.5491934161255765,
+      "epoch": 49,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3466414489527279,
+      "cfm_loss": 2.5573178758348494,
+      "epoch": 50,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34621387458167996,
+      "cfm_loss": 2.5117894173366966,
+      "epoch": 51,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34581636619844236,
+      "cfm_loss": 2.535651377922152,
+      "epoch": 52,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3451367531788667,
+      "cfm_loss": 2.539818855859878,
+      "epoch": 53,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3454566297182026,
+      "cfm_loss": 2.498397060643563,
+      "epoch": 54,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3459070624951974,
+      "cfm_loss": 2.5614821630848055,
+      "epoch": 55,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3453426259098201,
+      "cfm_loss": 2.5391860254387453,
+      "epoch": 56,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34660253538598557,
+      "cfm_loss": 2.515152120732948,
+      "epoch": 57,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34491557685002183,
+      "cfm_loss": 2.522112132455048,
+      "epoch": 58,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34608708529986815,
+      "cfm_loss": 2.536956416748943,
+      "epoch": 59,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34500444229222677,
+      "cfm_loss": 2.547358065575948,
+      "epoch": 60,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3444379025257725,
+      "cfm_loss": 2.5134493692248774,
+      "epoch": 61,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.344527039425167,
+      "cfm_loss": 2.5285425317658716,
+      "epoch": 62,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3445268329917439,
+      "cfm_loss": 2.5257813286063064,
+      "epoch": 63,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34467108589920614,
+      "cfm_loss": 2.4885243938406685,
+      "epoch": 64,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34395586126253536,
+      "cfm_loss": 2.512797574208547,
+      "epoch": 65,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3434314781101287,
+      "cfm_loss": 2.4962783583819688,
+      "epoch": 66,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34390198938611677,
+      "cfm_loss": 2.468390375267555,
+      "epoch": 67,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3438791984847743,
+      "cfm_loss": 2.455528634375474,
+      "epoch": 68,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3442073577065793,
+      "cfm_loss": 2.4598281409176934,
+      "epoch": 69,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3432490215598531,
+      "cfm_loss": 2.4521416487279843,
+      "epoch": 70,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3431711440446703,
+      "cfm_loss": 2.486386745980223,
+      "epoch": 71,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34369482218737085,
+      "cfm_loss": 2.532382702191205,
+      "epoch": 72,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3429699503941169,
+      "cfm_loss": 2.5081446705468253,
+      "epoch": 73,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34227115527420815,
+      "cfm_loss": 2.476097192424747,
+      "epoch": 74,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34262866416514115,
+      "cfm_loss": 2.526330700893097,
+      "epoch": 75,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34204726668157653,
+      "cfm_loss": 2.430164304176536,
+      "epoch": 76,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34278887516753276,
+      "cfm_loss": 2.4695050059044545,
+      "epoch": 77,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3416842819778686,
+      "cfm_loss": 2.46957299478661,
+      "epoch": 78,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3413835064399532,
+      "cfm_loss": 2.516000360100522,
+      "epoch": 79,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34131353589791597,
+      "cfm_loss": 2.4850657061553822,
+      "epoch": 80,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34092210713719634,
+      "cfm_loss": 2.45859573751595,
+      "epoch": 81,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34036982274725136,
+      "cfm_loss": 2.499368069787047,
+      "epoch": 82,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3405568379177788,
+      "cfm_loss": 2.498154807717897,
+      "epoch": 83,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3404813889758343,
+      "cfm_loss": 2.4982758527895075,
+      "epoch": 84,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3412827995581032,
+      "cfm_loss": 2.5140963398372356,
+      "epoch": 85,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.34006266457154855,
+      "cfm_loss": 2.5056246212580944,
+      "epoch": 86,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3395897606194957,
+      "cfm_loss": 2.4874843197046257,
+      "epoch": 87,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33959871222278765,
+      "cfm_loss": 2.559916032043189,
+      "epoch": 88,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3393651388946684,
+      "cfm_loss": 2.498689075995612,
+      "epoch": 89,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3389889407682537,
+      "cfm_loss": 2.510027635037523,
+      "epoch": 90,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33882953110306696,
+      "cfm_loss": 2.5206810320177606,
+      "epoch": 91,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3386810558285351,
+      "cfm_loss": 2.553334372262728,
+      "epoch": 92,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3371666351531495,
+      "cfm_loss": 2.4766240977578904,
+      "epoch": 93,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3374503210607391,
+      "cfm_loss": 2.50699705947289,
+      "epoch": 94,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33752772496935746,
+      "cfm_loss": 2.5410008478617185,
+      "epoch": 95,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33797194255088503,
+      "cfm_loss": 2.570725149504281,
+      "epoch": 96,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33616775407144867,
+      "cfm_loss": 2.4576240352563556,
+      "epoch": 97,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3364252659399246,
+      "cfm_loss": 2.4535517578678947,
+      "epoch": 98,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33596766744022283,
+      "cfm_loss": 2.586416449685604,
+      "epoch": 99,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33588324502109534,
+      "cfm_loss": 2.48201631163421,
+      "epoch": 100,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33596705109911673,
+      "cfm_loss": 2.487207432642354,
+      "epoch": 101,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33548850689858484,
+      "cfm_loss": 2.505148555555053,
+      "epoch": 102,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33486566414659047,
+      "cfm_loss": 2.431999939473964,
+      "epoch": 103,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33366383467424554,
+      "cfm_loss": 2.5038511707983035,
+      "epoch": 104,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33410555616464366,
+      "cfm_loss": 2.496260726461744,
+      "epoch": 105,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33330322800643214,
+      "cfm_loss": 2.4838983385010622,
+      "epoch": 106,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33458930275241444,
+      "cfm_loss": 2.5037275411453863,
+      "epoch": 107,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33464543626465,
+      "cfm_loss": 2.4030693554360427,
+      "epoch": 108,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33347421998613525,
+      "cfm_loss": 2.4510209459718206,
+      "epoch": 109,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33383408227351646,
+      "cfm_loss": 2.442579852783804,
+      "epoch": 110,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3327792396735829,
+      "cfm_loss": 2.4516845367325466,
+      "epoch": 111,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33150960180525735,
+      "cfm_loss": 2.5140681791879533,
+      "epoch": 112,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.33157830331236093,
+      "cfm_loss": 2.5043828576379927,
+      "epoch": 113,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3320767533136822,
+      "cfm_loss": 2.4141144919384816,
+      "epoch": 114,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3307359844197529,
+      "cfm_loss": 2.407017246870985,
+      "epoch": 115,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.329699006420618,
+      "cfm_loss": 2.515190080338759,
+      "epoch": 116,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3301597304875194,
+      "cfm_loss": 2.4273304659715467,
+      "epoch": 117,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3297010439876143,
+      "cfm_loss": 2.493603678829586,
+      "epoch": 118,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.32904121349187543,
+      "cfm_loss": 2.5170310801984734,
+      "epoch": 119,
+      "zifm_arch": "deep"
+    },
+    {
+      "gate_loss": 0.3289238297535381,
+      "cfm_loss": 2.483361045005754,
+      "epoch": 120,
+      "zifm_arch": "deep"
+    }
+  ]
+}

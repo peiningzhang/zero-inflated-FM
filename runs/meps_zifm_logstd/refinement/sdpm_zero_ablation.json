@@ -1,0 +1,14 @@
+[
+  {
+    "mode": "bernoulli",
+    "gate_brier": 0.09949317359317446,
+    "zero_mass_error_pooled": 0.0011233283803863403,
+    "mean_rmse": 24809.652315177656
+  },
+  {
+    "mode": "continuous",
+    "gate_brier": 0.09949317359317446,
+    "zero_mass_error_pooled": 0.14260921248142644,
+    "mean_rmse": 24892.755572656075
+  }
+]

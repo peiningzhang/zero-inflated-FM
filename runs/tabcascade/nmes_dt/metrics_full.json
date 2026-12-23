@@ -1,0 +1,109 @@
+{
+  "dataset": "nmes",
+  "seed": 0,
+  "encoder": "dt",
+  "missing_mechanism": null,
+  "n_train": 3083,
+  "n_val": 441,
+  "n_test": 882,
+  "task": "regression",
+  "target": "visits",
+  "metrics": {
+    "detection": {
+      "detection_score": 0.9985035838812149
+    },
+    "ml_efficiency": {
+      "mle_real": 0.9822027122685778,
+      "mle_gen": 1.0425267947652697,
+      "mle_abs_diff": 0.060324082496691855,
+      "mle_feat_imp_abs_diff": 205.0332251778131,
+      "mle_feat_imp_rank_dist": 0.8562091503267976
+    },
+    "similarity": {
+      "train_vs_test": {
+        "JD_max": 0.03576350588726167,
+        "WD_max": 0.010731911365956736,
+        "JD_min": 0.00045032742192725923,
+        "WD_min": 0.001739943750758703,
+        "JD_avg": 0.014442759558656279,
+        "WD_avg": 0.004482106687776016
+      },
+      "train_vs_gen": {
+        "JD_max": 0.021971415721191077,
+        "WD_max": 0.011712977979601398,
+        "JD_min": 0.0030827404474139293,
+        "WD_min": 0.0013621787290137826,
+        "JD_avg": 0.008671931620499496,
+        "WD_avg": 0.003503306781821885
+      },
+      "corr_train_vs_gen": {
+        "corr_l2_norm_diff": 0.3753483529452602,
+        "corr_l2_norm_diff_cat": 0.16178936908792754,
+        "corr_l2_norm_diff_num": 0.24014590379348066,
+        "corr_min_abs_diff": 0.0,
+        "corr_max_abs_diff": 0.08126085509829312,
+        "corr_avg_abs_diff": 0.014498097040205918
+      },
+      "sdmetrics": {
+        "shape": {
+          "all": {
+            "min": 0.9730781706130393,
+            "max": 0.9974051248783652,
+            "avg": 0.9895692848729023
+          },
+          "cat": {
+            "min": 0.9769704832954914,
+            "max": 0.9974051248783652,
+            "avg": 0.9921432947706058
+          },
+          "num": {
+            "min": 0.9730781706130393,
+            "max": 0.9957833279273435,
+            "avg": 0.9872526759649691
+          }
+        },
+        "trend": {
+          "min": 0.9416153097632176,
+          "max": 0.9995516684386707,
+          "avg": 0.9807769853607374,
+          "avg_mixed": 0.9735178577864273
+        }
+      }
+    },
+    "dcr": {
+      "dcr_min": 0.0,
+      "dcr_max": 1.4214584531385455,
+      "dcr_mean": 0.031945134899757484,
+      "dcr_median": 0.0007357182270079883,
+      "dcr_share": 0.9847551086603957
+    },
+    "alpha_precision": {
+      "alpha_precision": 0.9787294805403007,
+      "beta_recall": 0.7308249540490863,
+      "authenticity": 0.22932208887447292
+    },
+    "mia": {
+      "mia_score": 0.8787289367539568
+    }
+  },
+  "runtime_sec": {
+    "preprocess": 0.1277474199887365,
+    "train": 0.0,
+    "sample": 0.0,
+    "detection": 28.666265213047154,
+    "ml_efficiency": 186.5323656090186,
+    "similarity": 2.5482191179762594,
+    "dcr": 0.8673340430250391,
+    "alpha_precision": 1.0988310229731724,
+    "mia": 570.9909863619832,
+    "total": 790.8901945999824
+  },
+  "notes": {
+    "detection": "train real vs synthetic (5-fold LGBM CV); higher=better",
+    "ml_efficiency": "LGBM on real vs synthetic, evaluated on held-out TEST; lower mle_abs_diff=better",
+    "similarity": "JD/WD/corr/SDMetrics; train vs gen",
+    "dcr": "distance to closest record; dcr_share~0.5 is ideal privacy/utility tradeoff",
+    "alpha_precision": "higher=better",
+    "mia": "membership inference; higher=better privacy (harder to infer membership)"
+  }
+}

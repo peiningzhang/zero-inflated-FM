@@ -1,0 +1,83 @@
+{
+  "dataset": "meps",
+  "created_unix": 1791554918.3002563,
+  "root": "/shared/healthinfolab/phz24002/Zero-inflated-FM",
+  "config": {
+    "branch": "cond_residual",
+    "dataset": "meps",
+    "method": "zifm",
+    "max_samples": null,
+    "batch_size": 512,
+    "moment_epochs": 20,
+    "epochs": 120,
+    "lr": 0.001,
+    "hidden": 256,
+    "tail_scale": 2.0,
+    "lambda_gate": 1.0,
+    "lambda_cfm": 1.0,
+    "seed": 42,
+    "sample_steps": 50,
+    "device": "cuda",
+    "run_dir": "runs/branches/cond_residual_meps"
+  },
+  "checkpoint": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/branches/cond_residual_meps/checkpoint.pt",
+  "checkpoint_sha256": "286eec914efa7d6609280b04d0c23b38dfc4de207c7067ea127491c5c14dc95f",
+  "config_sha256": "2a6a675b66e484852bd09a06036344d7f596dae35e70fb563335cf93e4a6e6a1",
+  "calibration_sha256": "44acb9d7e3ef8ba03a231147d8284c008c96de01b8752d40e62a4d1b6c866033",
+  "script_sha256": "d3712981776e58e8a4e46b66aeed5a125da9dda8a7805674251ef1d0fad8533d",
+  "sources": {
+    "src/zifm/cond_residual.py": "00ead75a5715a74d2675da716a92e1a97205621286aa083c7c39177e98ffa173",
+    "src/zifm/flow.py": "a8a6b93d4e48c33acc1d563a1ee828acd4923a5a8536497be237026aa75b7832",
+    "src/data/loaders.py": "1af650c6d0d020b7be29ae9d70ef3ff15f4c864e908bc190ee6dad59db45114c"
+  },
+  "split_hashes": {
+    "train": {
+      "x": "87616a333532312c810fcdb0e820e755b8e9b3e543f3c4c004fbbb574f7bfa30",
+      "y": "af196acabf9c8e231808e066b8ff4968acfc3add2ef67596590fdf05cd1a637f",
+      "n": 15701,
+      "n_positive": 13323
+    },
+    "val": {
+      "x": "6654abf2b01493ffda5dee949b8d73b4f2a573b957ea5a87e941a3af042073aa",
+      "y": "ee5d9bee361b75fde406dcbe8f5c49ca10702527ab34d8d62856d265c8a276e4",
+      "n": 3365,
+      "n_positive": 2884
+    },
+    "test": {
+      "x": "edf33e34aba824276de5786074ae3bf7866e8e8495a037747e79dffd96cd59b4",
+      "y": "b37f72f92509ee7997b9f8216eb2946481d1928fd8308cb4e8edbb28daf1dd35",
+      "n": 3365,
+      "n_positive": 2834
+    }
+  },
+  "residual_fit": {
+    "n": 13323,
+    "mean": 0.009200072847306728,
+    "std_mle": 0.908938467502594,
+    "quantiles": [
+      -3.9698500633239746,
+      -2.330694947242737,
+      0.028488656505942345,
+      2.0623626661300674,
+      4.088827133178711
+    ]
+  },
+  "scale": 2.0,
+  "r_tail_scale": 1.0,
+  "k": 200,
+  "steps": 50,
+  "seeds": [
+    42,
+    142,
+    242,
+    342,
+    442
+  ],
+  "selection": "none; residual parameters train-only; validation diagnostic only",
+  "support": "same expm1 inversion and clamp(min=0) as frozen CR",
+  "coupling": "identical Bernoulli uniforms and Gaussian source; empirical uses Phi(source)",
+  "host": "gpu39.storrs.hpc.uconn.edu",
+  "torch": "2.12.0+cu130",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "native_sampler_max_abs_diff": 0.0
+}

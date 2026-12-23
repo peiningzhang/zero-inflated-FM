@@ -1,0 +1,55 @@
+model_name: tabcascade
+data:
+  cat_encoding: null
+  encoder: dt
+  max_depth: 8
+  k_max: 10
+  batch_size: 4096
+highres:
+  model:
+    mlp_n_layers: 5
+    mlp_n_units: 394
+    mlp_emb_dim: 256
+    cat_emb_dim: 8
+    gamma_input_dim: 16
+    generation_steps: 200
+    generation_batch_size: 4096
+  training:
+    num_steps_warmup: -1
+    ema_decay: 0.999
+    lr: 0.002
+    weight_decay: 0
+    betas:
+    - 0.9
+    - 0.999
+    clip_grad: false
+lowres:
+  model:
+    variant: cdtd
+    mlp_act: relu
+    mlp_n_layers: 5
+    mlp_n_units: 664
+    mlp_emb_dim: 256
+    cat_emb_dim: 16
+    cat_emb_init_sigma: 0.001
+    normalize_by_entropy: true
+    timewarp_variant: logistic
+    timewarp_weight_low_noise: 3.0
+    sigma_min: 0
+    sigma_max: 100
+    sigma_data: 1.0
+    generation_steps: 200
+    generation_batch_size: 4096
+  training:
+    num_steps_train: 30000
+    log_steps: 100
+    lr: 0.001
+    weight_decay: 0
+    betas:
+    - 0.9
+    - 0.999
+    ema_decay: 0.999
+    clip_grad: false
+    scheduler: true
+    num_steps_warmup: 1000
+    patience: 10

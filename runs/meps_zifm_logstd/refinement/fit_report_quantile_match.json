@@ -1,0 +1,32 @@
+{
+  "chosen": {
+    "K": 50.0,
+    "n_test": 3365.0,
+    "mean_rmse": 24879.983279737145,
+    "mean_mae": 9369.76171875,
+    "median_rmse": 25500.760145532917,
+    "median_mae": 7772.75732421875,
+    "one_shot_rmse": 29255.592012468318,
+    "one_shot_mae": 11510.845703125,
+    "quantile_mae_q50": 7772.75732421875,
+    "quantile_mae_q90": 16910.27734375,
+    "quantile_mae_q95": 26764.265625,
+    "quantile_mae_q99": 49088.0078125,
+    "zero_mass_error_pooled": 0.0011649331352154568,
+    "subgroup_zero_mass_error": NaN,
+    "zero_mass_error_per_unit": 0.19898959881129277,
+    "zero_brier_per_unit": 0.10259803863298664,
+    "p0_true": 0.14294205052005943,
+    "p0_pred_sample": 0.14177711738484397,
+    "positive_wasserstein": 1865.168461413351,
+    "marginal_quantile_error": 467.2093505859375,
+    "positive_tail_quantile_error": 0.2864583333333333
+  },
+  "levels": [
+    0.5,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "method": "quantile_match"
+}

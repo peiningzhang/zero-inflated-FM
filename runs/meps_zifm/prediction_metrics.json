@@ -1,0 +1,6 @@
+{
+  "method": "zifm",
+  "rmse": 56233.80677137197,
+  "mae": 15134.037109375,
+  "run_dir": "runs/meps_zifm"
+}

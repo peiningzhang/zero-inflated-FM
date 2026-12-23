@@ -1,0 +1,11 @@
+dataset: precip
+method: vanilla_cfm
+batch_size: 128
+epochs: 100
+lr: 0.001
+hidden: 128
+seed: 42
+sample_steps: 50
+log_positive: true
+device: cuda
+run_dir: runs/precip_vanilla_cfm

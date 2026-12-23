@@ -1,0 +1,83 @@
+{
+  "run_dir": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/meps_zifm_logstd",
+  "sample_steps": 50,
+  "target_refinement": {
+    "method": "piecewise_affine",
+    "a": 1.0,
+    "b": 0.0,
+    "breakpoints": [
+      0.9073999693498767,
+      1.6519220834776338
+    ],
+    "segment_a": [
+      1.0325198978357504,
+      1.00507092295373,
+      1.0277155443035237
+    ],
+    "segment_b": [
+      -0.0378417433241513,
+      -0.005714679618484375,
+      -0.03820233012740326
+    ],
+    "sample_quantiles": null,
+    "target_quantiles": null,
+    "match_levels": null
+  },
+  "use_calibration": true,
+  "by_k": {
+    "100": {
+      "K": 100.0,
+      "n_test": 3365.0,
+      "mean_rmse": 23801.93740013615,
+      "mean_mae": 9127.3515625,
+      "median_rmse": 24197.37241933512,
+      "median_mae": 7103.2958984375,
+      "one_shot_rmse": 31918.370885745408,
+      "one_shot_mae": 11625.5556640625,
+      "quantile_mae_q50": 7103.2958984375,
+      "quantile_mae_q90": 16777.955078125,
+      "quantile_mae_q95": 27393.978515625,
+      "quantile_mae_q99": 67137.5,
+      "zero_mass_error_pooled": 0.010106983655274876,
+      "subgroup_zero_mass_error": NaN,
+      "zero_mass_error_per_unit": 0.21008320950965825,
+      "zero_brier_per_unit": 0.11139254086181276,
+      "gate_brier": 0.10999874650741069,
+      "gate_zero_mass_error": 0.010330447089618944,
+      "p0_pred_gate": 0.14747044444084167,
+      "p0_true": 0.15780089153046062,
+      "p0_pred_sample": 0.14769390787518574,
+      "positive_wasserstein": 501.09444225201094,
+      "marginal_quantile_error": 2687.7351684570312,
+      "positive_tail_quantile_error": 3439.4791666666665,
+      "total_sampling_sec": 0.7117152479477227
+    },
+    "200": {
+      "K": 200.0,
+      "n_test": 3365.0,
+      "mean_rmse": 23638.7207775717,
+      "mean_mae": 9153.8203125,
+      "median_rmse": 24173.353925345156,
+      "median_mae": 7093.70068359375,
+      "one_shot_rmse": 33421.01470631914,
+      "one_shot_mae": 11885.0380859375,
+      "quantile_mae_q50": 7093.70068359375,
+      "quantile_mae_q90": 16800.88671875,
+      "quantile_mae_q95": 27940.1015625,
+      "quantile_mae_q99": 72829.4140625,
+      "zero_mass_error_pooled": 0.010432392273402674,
+      "subgroup_zero_mass_error": NaN,
+      "zero_mass_error_per_unit": 0.2099004457652303,
+      "zero_brier_per_unit": 0.1110094279346211,
+      "gate_brier": 0.10999874650741069,
+      "gate_zero_mass_error": 0.010330447089618944,
+      "p0_pred_gate": 0.14747044444084167,
+      "p0_true": 0.15780089153046062,
+      "p0_pred_sample": 0.14736849925705794,
+      "positive_wasserstein": 549.5772030830365,
+      "marginal_quantile_error": 2848.148712158203,
+      "positive_tail_quantile_error": 3667.7760416666665,
+      "total_sampling_sec": 1.0500954170711339
+    }
+  }
+}

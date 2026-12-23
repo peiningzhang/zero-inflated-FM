@@ -1,0 +1,13 @@
+seed: 42
+max_samples: null
+k: 200
+eval_seed: 42
+calibrate: true
+run_dir: runs/meps_baselines
+models:
+  - tweedie
+  - two_part_gamma
+  - two_part_lognormal
+  - two_part_xgb
+  - two_part_lgbm
+  - super_learner_cv

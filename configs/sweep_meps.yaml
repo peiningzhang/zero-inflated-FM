@@ -1,0 +1,112 @@
+# MEPS ZIFM hyperparameter sweep (train on gpu37)
+# Each entry becomes runs/sweep_meps/<id>/ with config.yaml + checkpoint
+
+base:
+  dataset: meps
+  method: zifm
+  max_samples: null
+  batch_size: 512
+  seed: 42
+  log_positive: true
+  device: cuda
+  sample_steps: 50
+
+trials:
+  - id: e120_lr1e3_h256
+    epochs: 120
+    lr: 0.001
+    hidden: 256
+    lambda_gate: 1.0
+    lambda_cfm: 1.0
+    tail_scale: 1.0
+
+  - id: e120_lr5e4_h256
+    epochs: 120
+    lr: 0.0005
+    hidden: 256
+    lambda_gate: 1.0
+    lambda_cfm: 1.0
+    tail_scale: 1.0
+
+  - id: e200_lr1e3_h256
+    epochs: 200
+    lr: 0.001
+    hidden: 256
+    lambda_gate: 1.0
+    lambda_cfm: 1.0
+    tail_scale: 1.0
+
+  - id: e120_lr1e3_h512
+    epochs: 120
+    lr: 0.001
+    hidden: 512
+    lambda_gate: 1.0
+    lambda_cfm: 1.0
+    tail_scale: 1.0
+
+  - id: e120_steps100
+    epochs: 120
+    lr: 0.001
+    hidden: 256
+    sample_steps: 100
+    lambda_gate: 1.0
+    lambda_cfm: 1.0
+    tail_scale: 1.0
+
+  - id: e120_lg05
+    epochs: 120
+    lr: 0.001
+    hidden: 256
+    lambda_gate: 0.5
+    lambda_cfm: 1.0
+    tail_scale: 1.0
+
+  - id: e120_lg20
+    epochs: 120
+    lr: 0.001
+    hidden: 256
+    lambda_gate: 2.0
+    lambda_cfm: 1.0
+    tail_scale: 1.0
+
+  - id: e120_lc15
+    epochs: 120
+    lr: 0.001
+    hidden: 256
+    lambda_gate: 1.0
+    lambda_cfm: 1.5
+    tail_scale: 1.0
+
+  - id: e120_tail05
+    epochs: 120
+    lr: 0.001
+    hidden: 256
+    lambda_gate: 1.0
+    lambda_cfm: 1.0
+    tail_scale: 0.5
+
+  - id: e120_tail20
+    epochs: 120
+    lr: 0.001
+    hidden: 256
+    lambda_gate: 1.0
+    lambda_cfm: 1.0
+    tail_scale: 2.0
+
+  - id: e200_h512_steps100_tail05
+    epochs: 200
+    lr: 0.0005
+    hidden: 512
+    sample_steps: 100
+    lambda_gate: 1.5
+    lambda_cfm: 1.0
+    tail_scale: 0.5
+
+  - id: e200_h512_lg15_lc15
+    epochs: 200
+    lr: 0.001
+    hidden: 512
+    sample_steps: 50
+    lambda_gate: 1.5
+    lambda_cfm: 1.5
+    tail_scale: 1.0

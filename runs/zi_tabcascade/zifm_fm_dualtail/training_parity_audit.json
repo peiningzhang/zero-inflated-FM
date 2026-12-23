@@ -1,0 +1,172 @@
+{
+  "checklist": [
+    {
+      "topic": "condition_normalization (FM input)",
+      "status": "match",
+      "zifm": "Raw X from prepare_meps_arrays (sklearn StandardScaler + OHE); velocity(t,y,x) uses x directly",
+      "cascade": "ZifmPositiveFM.loss(x_pos, ...) uses same raw x, not encoder(h)",
+      "impact": "none \u2014 FM path uses identical X"
+    },
+    {
+      "topic": "encoder_side_path",
+      "status": "mismatch",
+      "zifm": "N/A (no encoder)",
+      "cascade": "MLPEncoder h=128 for lowres only; no grad into velocity via x",
+      "impact": "lowres trains on h; does not change FM input tensor"
+    },
+    {
+      "topic": "positive_only_filter",
+      "status": "match",
+      "zifm": "cfm_loss(..., positive_only=True) masks y.squeeze(-1)>0",
+      "cascade": "stage 1b/2: pos=b>0 before loss; b=0 iff y<=0; ZifmPositiveFM also calls positive_only=True",
+      "impact": "same training rows for MEPS stage 1b/2"
+    },
+    {
+      "topic": "time_noise_sampling",
+      "status": "match",
+      "zifm": "t~U(0,1), y0~N(0,1), y_t=t*y+(1-t)*y0 in cfm_loss",
+      "cascade": "Same cfm_loss() code path",
+      "impact": "per-step RNG differs across runs unless seed fixed"
+    },
+    {
+      "topic": "target_scale_transform",
+      "status": "match",
+      "zifm": "log1p(y/2.0), log_positive=True",
+      "cascade": "same via cfm_loss tail_scale=2.0",
+      "impact": "none"
+    },
+    {
+      "topic": "loss_reduction",
+      "status": "match",
+      "zifm": "F.mse_loss(pred_v, target_v) default mean",
+      "cascade": "identical",
+      "impact": "none"
+    },
+    {
+      "topic": "y_shape_broadcast",
+      "status": "match",
+      "zifm": "TensorDataset y.unsqueeze(-1) -> (B,1); squeeze in mask",
+      "cascade": "make_loader unsqueeze(-1); squeeze in mask",
+      "impact": "none"
+    },
+    {
+      "topic": "batch_size",
+      "status": "match",
+      "zifm": "512",
+      "cascade": "512",
+      "impact": "low if match"
+    },
+    {
+      "topic": "velocity_hidden",
+      "status": "match",
+      "zifm": "256",
+      "cascade": "256",
+      "impact": "architecture width"
+    },
+    {
+      "topic": "velocity_lr",
+      "status": "partial",
+      "zifm": "resume lr=0.0005 (sweep init often 0.001)",
+      "cascade": "joint Adam lr=0.0005 on all params",
+      "impact": "cascade applies same lr to lowres+encoder+velocity"
+    },
+    {
+      "topic": "optimizer_velocity",
+      "status": "partial",
+      "zifm": "Dedicated Adam(velocity.parameters())",
+      "cascade": "Shared Adam(model.parameters()); velocity grad only from loss_high",
+      "impact": "per-param Adam state should still be separate"
+    },
+    {
+      "topic": "optimizer_step_order",
+      "status": "partial",
+      "zifm": "gate.step() then velocity.step() sequential",
+      "cascade": "single backward on lambda_low*low+lambda_high*high",
+      "impact": "velocity grad isolated; step order differs for lowres"
+    },
+    {
+      "topic": "epochs_velocity_training",
+      "status": "mismatch",
+      "zifm": "200",
+      "cascade": "180",
+      "impact": "HIGH \u2014 transplant 120ep from scratch vs ZIFM ~120 sweep + 80 resume"
+    },
+    {
+      "topic": "velocity_init",
+      "status": "mismatch",
+      "zifm": "meps_zifm_resume from sweep e120_tail20 weights",
+      "cascade": "random init at cascade build",
+      "impact": "HIGH \u2014 primary weight divergence vs checkpoint"
+    },
+    {
+      "topic": "weight_decay",
+      "status": "match",
+      "zifm": "0",
+      "cascade": "same PyTorch Adam default",
+      "impact": "none"
+    },
+    {
+      "topic": "lambda_cfm_high",
+      "status": "match",
+      "zifm": "1.0",
+      "cascade": "1.0",
+      "impact": "none"
+    },
+    {
+      "topic": "bucket_conditioning_fm",
+      "status": "n/a",
+      "zifm": "N/A",
+      "cascade": "zifm_condition_mode=x_only",
+      "impact": "x_only: bucket not fed to velocity; batch composition only via pos mask"
+    },
+    {
+      "topic": "joint_lowres_loss",
+      "status": "mismatch",
+      "zifm": "N/A",
+      "cascade": "lambda_low=1.0 cross-entropy on all units",
+      "impact": "HIGH \u2014 extra objective; alters training trajectory / early epochs"
+    },
+    {
+      "topic": "cfm_epoch_metric",
+      "status": "partial",
+      "zifm": "cfm_loss weighted by full batch size in epoch mean",
+      "cascade": "high loss mean over batches (unweighted batch count)",
+      "impact": "monitoring only, not gradient"
+    }
+  ],
+  "positive_mask": {
+    "n": 15701,
+    "n_positive_y": 13323,
+    "n_positive_b": 13323,
+    "masks_identical": true,
+    "n_mismatch": 0
+  },
+  "tensor_parity": {
+    "x_batch_max_abs_diff_zifm_vs_cascade_loader": 0.0,
+    "y_batch_max_abs_diff": 0.0
+  },
+  "fixed_batch_index": 0,
+  "fixed_batch_seed": 0,
+  "n_pos_in_batch": 432,
+  "checkpoint_loss_grad": {
+    "loss_zifm_ckpt": 2.643494129180908,
+    "loss_transplant_ckpt": 2.5953314304351807,
+    "grad_norm_zifm_ckpt": 10.068394660949707,
+    "grad_norm_transplant_ckpt": 8.759485244750977,
+    "loss_ratio_transplant_over_zifm": 0.9817806674075532
+  },
+  "cascade_vs_direct_cfm": {
+    "cascade_high": 2.5953314304351807,
+    "direct_cfm": 2.5953314304351807,
+    "abs_diff": 0.0
+  },
+  "cfm_loss_with_zifm_weights_on_batch": 2.643494129180908,
+  "final_transplant_high_loss_epoch": 2.5056220177681214,
+  "final_zifm_cfm_loss_epoch": 2.512459707460573,
+  "root_causes_ranked": [
+    "Velocity init: random (cascade) vs sweep e120_tail20 + resume (ZIFM checkpoint)",
+    "Training length: 120 cascade epochs vs ~200 ZIFM velocity epochs",
+    "Joint lambda_low * CE(lowres) trains alongside FM \u2014 different trajectory",
+    "Not explained by: X scaling, cfm_loss math, y shape, bucket cond (x_only), transform audit"
+  ]
+}

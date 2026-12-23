@@ -1,0 +1,17 @@
+batch_size: 256
+dataset: synthetic
+device: cuda
+epochs: 40
+hidden: 128
+lr: 0.001
+method: zifm
+n_samples: 10000
+run_dir: runs/synthetic_benchmark/cells/z0.75_fgamma_t0.8_sx1/resume
+sample_steps: 50
+seed: 42
+synthetic_v2:
+  pos_family: gamma
+  sigma_x_dependent: true
+  tail_heaviness: 0.8
+  zero_rate_scale: 0.75
+x_dim: 5

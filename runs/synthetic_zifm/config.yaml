@@ -1,0 +1,11 @@
+batch_size: 256
+device: cuda
+epochs: 80
+hidden: 128
+lr: 0.001
+method: zifm
+n_samples: 20000
+run_dir: runs/synthetic_zifm
+sample_steps: 50
+seed: 42
+x_dim: 5

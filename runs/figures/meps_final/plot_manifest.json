@@ -1,0 +1,18 @@
+{
+  "figures": [
+    "pareto_rmse_posw_tail.png",
+    "positive_density_log1p.png",
+    "positive_qq_cond_residual.png",
+    "positive_qq_dist_ft.png",
+    "positive_qq_hybrid.png",
+    "positive_qq_logstd.png",
+    "positive_qq_resume.png",
+    "rmse_vs_k.png",
+    "tail_quantile_curve_cond_residual.png",
+    "tail_quantile_curve_dist_ft.png",
+    "tail_quantile_curve_hybrid.png",
+    "tail_quantile_curve_logstd.png",
+    "tail_quantile_curve_resume.png",
+    "zero_gate_reliability.png"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "fold2_seed2042",
+  "fold": "2",
+  "train_seed": 2042,
+  "k": 1000,
+  "n_folds": 5,
+  "fold_seed": 20261015,
+  "val_frac": 0.15,
+  "config": {
+    "branch": "cond_residual",
+    "dataset": "meps",
+    "method": "zifm",
+    "max_samples": null,
+    "batch_size": 512,
+    "moment_epochs": 20,
+    "epochs": 120,
+    "lr": 0.001,
+    "hidden": 256,
+    "tail_scale": 2.0,
+    "lambda_gate": 1.0,
+    "lambda_cfm": 1.0,
+    "seed": 2042,
+    "sample_steps": 50,
+    "device": "cuda",
+    "run_dir": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/residual_cv_20261015/runs/fold2_seed2042"
+  },
+  "config_sha256": "2a6a675b66e484852bd09a06036344d7f596dae35e70fb563335cf93e4a6e6a1",
+  "script_sha256": "5b9d7b91395c3d366cd616f833a0304fd6f05d9d268c7d82c207286308a1f0e7",
+  "eval_script_sha256": "ee42b5c036198402326e6bea40ffc132b5d9b78e0e2be4f08a8058122e6de134",
+  "checkpoint_sha256": "2838c636138c9ca45c7482b81b5775c20bde0089198d7b3c6c04e6d5ff0859b5",
+  "train_sec": 27.591241818852723,
+  "split_hashes": {
+    "train": {
+      "x": "9297adfd5f2db5347290f74cb55e3daf6446ab85d5a330b523b8182a853650b8",
+      "y": "37f58d15fa10972118645475ab895f04aae451847e5be14ea9725ac6694a3aa2",
+      "n": 14580,
+      "n_positive": 12369
+    },
+    "val": {
+      "x": "728f1b4edac7483f3c5a7b55e296950ba8052779875cc44a43ee9be45838bf17",
+      "y": "98a0ff99500a4c74b36d8c3681b45ec9043c9bc73c210d571c9d5c758b0699aa",
+      "n": 3365,
+      "n_positive": 2890
+    },
+    "test": {
+      "x": "254bda8def4699e30ba9495b84e87916438c517bb4d9a4f33df3bbf271082511",
+      "y": "d607e17c09bd4fd67b67f7259e7681abcb1fbf9550a960b0df492e6d37a86742",
+      "n": 4486,
+      "n_positive": 3782
+    }
+  },
+  "residual_fit": {
+    "n": 12369,
+    "mean": 0.0729517713189125,
+    "std_mle": 0.9316165447235107
+  },
+  "scale": 2.0,
+  "r_tail_scale": 1.0,
+  "gate_calibration": "isotonic",
+  "host": "gpu39.storrs.hpc.uconn.edu",
+  "torch": "2.12.0+cu130",
+  "gpu": "NVIDIA A100-PCIE-40GB"
+}

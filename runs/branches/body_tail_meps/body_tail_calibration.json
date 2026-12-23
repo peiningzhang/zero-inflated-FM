@@ -1,0 +1,7 @@
+{
+  "threshold": 21683.98828125,
+  "quantile_level": 0.9,
+  "mass_multiplier": 0.5,
+  "severity_scale": 1.0,
+  "method": "val_grid"
+}

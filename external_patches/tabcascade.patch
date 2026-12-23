@@ -1,0 +1,37 @@
+diff --git a/disttree/model.py b/disttree/model.py
+index 6decea0..9770498 100644
+--- a/disttree/model.py
++++ b/disttree/model.py
+@@ -2,15 +2,28 @@ from pathlib import Path
+ 
+ import numpy as np
+ import pandas as pd
+-import rpy2
+-import rpy2.robjects as robjects
+-import rpy2.robjects.packages as rpackages
+-from rpy2.robjects import pandas2ri
+ from sklearn.preprocessing import OrdinalEncoder
+ 
++# rpy2 is optional — only required when encoder='dt' (distributional regression tree).
++# If R is not installed, importing this module still works; errors surface only when
++# DistTree.fit() is actually called.
++try:
++    import rpy2
++    import rpy2.robjects as robjects
++    import rpy2.robjects.packages as rpackages
++    from rpy2.robjects import pandas2ri
++    _HAS_RPY2 = True
++except ModuleNotFoundError:
++    _HAS_RPY2 = False
++
+ 
+ class DistTree:
+     def __init__(self, max_depth=3, seed=42, suppress_warnings=True):
++        if not _HAS_RPY2:
++            raise RuntimeError(
++                "rpy2 is not installed (R is required). "
++                "Use encoder='gmm' to bypass the distributional regression tree encoder."
++            )
+         self.seed = seed
+         self.max_depth = max_depth
+         self.models = []

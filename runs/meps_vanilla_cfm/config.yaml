@@ -1,0 +1,12 @@
+batch_size: 512
+dataset: meps
+device: cuda
+epochs: 80
+hidden: 256
+log_positive: true
+lr: 0.001
+max_samples: null
+method: vanilla_cfm
+run_dir: runs/meps_vanilla_cfm
+sample_steps: 50
+seed: 42

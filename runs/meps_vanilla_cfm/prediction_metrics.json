@@ -1,0 +1,6 @@
+{
+  "method": "vanilla_cfm",
+  "rmse": 29049.42656921131,
+  "mae": 10266.3544921875,
+  "run_dir": "runs/meps_vanilla_cfm"
+}

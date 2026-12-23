@@ -1,0 +1,16 @@
+batch_size: 512
+branch: cond_residual
+dataset: meps
+device: cuda
+epochs: 120
+hidden: 256
+lambda_cfm: 1.0
+lambda_gate: 1.0
+lr: 0.001
+max_samples: null
+method: zifm
+moment_epochs: 20
+run_dir: /shared/healthinfolab/phz24002/Zero-inflated-FM/runs/residual_cv_20261015/runs/fold4_seed42
+sample_steps: 50
+seed: 42
+tail_scale: 2.0

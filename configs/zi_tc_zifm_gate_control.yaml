@@ -1,0 +1,28 @@
+# Eval: ZIFM calibrated gate + velocity from recovered FM control (no low-res gate).
+dataset: meps
+seed: 42
+stage: "1b"
+n_positive_bins: 1
+encoder: mlp
+hidden: 128
+h_dim: 128
+highres_backend: zifm
+zifm_hidden: 256
+log_positive: true
+tail_scale: 2.0
+zifm_condition_mode: x_only
+# Velocity weights (trained with zi_tc_zifm_fm_control_2bin recipe)
+run_dir: runs/zi_tabcascade/zifm_fm_control_2bin
+eval_run_dir: runs/zi_tabcascade/zifm_gate_control_2bin
+sample_gate: zifm
+zifm_gate_config: configs/meps_zifm_resume.yaml
+zifm_gate_checkpoint: runs/meps_zifm_resume/checkpoint.pt
+zifm_calibration: runs/meps_zifm_resume/gate_calibration.json
+# Set after scripts/fit_zi_tc_tail_calibration.py:
+# tail_calibration: runs/zi_tabcascade/zifm_gate_control_2bin/tail_calibration.json
+tail_scale_grid: [1.25, 1.5, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0, 3.25, 3.5, 4.0]
+positive_multiplier_grid: [0.88, 0.92, 0.96, 1.0, 1.04, 1.08, 1.12]
+device: cuda
+eval_k: 100
+k_values: [100, 200]
+sample_steps: 50

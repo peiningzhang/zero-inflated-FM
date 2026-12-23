@@ -1,0 +1,63 @@
+{
+  "split": "val",
+  "seed": 42,
+  "n": 3365,
+  "n_positive": 2884,
+  "k": 200,
+  "steps": 50,
+  "wall_sec": 1.4238914838060737,
+  "shared_gate_zero_fraction": 0.14243833580980683,
+  "metrics": {
+    "flow": {
+      "crps": 6121.8694165293855,
+      "pinball_q50": 3756.3182719071942,
+      "pinball_q90": 4136.958514295785,
+      "pinball_q95": 3333.451215051978,
+      "pinball_q99": 1660.5577988411926,
+      "rmse": 24808.56455417053,
+      "mae": 9130.354037019015,
+      "positive_component_crps": 6939.369946350451,
+      "positive_component_pinball_q50": 4284.372073690703,
+      "positive_component_pinball_q90": 4645.888274254236,
+      "positive_component_pinball_q95": 3702.768906308148,
+      "positive_component_pinball_q99": 1810.969135850996,
+      "positive_w1_pooled": 993.2205360800631,
+      "tail_quantile_error_pooled": 4596.5597135417365,
+      "positive_path_clipped_zero_fraction": 0.00015601783060921248
+    },
+    "gaussian": {
+      "crps": 6138.715104943022,
+      "pinball_q50": 3757.3554831467977,
+      "pinball_q90": 4154.168668908288,
+      "pinball_q95": 3321.944982382766,
+      "pinball_q99": 1664.8349757831113,
+      "rmse": 24903.99549440431,
+      "mae": 9760.425019367105,
+      "positive_component_crps": 6958.371573118373,
+      "positive_component_pinball_q50": 4286.650846372199,
+      "positive_component_pinball_q90": 4660.78407028177,
+      "positive_component_pinball_q95": 3686.2101012934936,
+      "positive_component_pinball_q99": 1834.4807479105323,
+      "positive_w1_pooled": 1303.621377850598,
+      "tail_quantile_error_pooled": 8914.322799479258,
+      "positive_path_clipped_zero_fraction": 5.0520059435364044e-05
+    },
+    "empirical": {
+      "crps": 6135.287227988407,
+      "pinball_q50": 3756.837364621113,
+      "pinball_q90": 4150.956986684745,
+      "pinball_q95": 3316.8025796113616,
+      "pinball_q99": 1658.972317925772,
+      "rmse": 25030.786948204473,
+      "mae": 9660.990132357563,
+      "positive_component_crps": 6955.5270118544195,
+      "positive_component_pinball_q50": 4285.880301061517,
+      "positive_component_pinball_q90": 4658.773764317442,
+      "positive_component_pinball_q95": 3686.888135110696,
+      "positive_component_pinball_q99": 1832.9216603903428,
+      "positive_w1_pooled": 1482.4198601270912,
+      "tail_quantile_error_pooled": 5250.8570052083205,
+      "positive_path_clipped_zero_fraction": 0.0003967310549777117
+    }
+  }
+}

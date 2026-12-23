@@ -1,0 +1,22 @@
+[
+  {
+    "model": "ZIFM enc",
+    "run_dir": "runs/zifm_arch/enc_meps",
+    "mean_rmse": 23773.7791694968,
+    "mean_mae": 7873.24560546875,
+    "zero_mass_error_pooled": 0.012490341753343237,
+    "positive_wasserstein": 3168.552485961598,
+    "positive_tail_quantile_error": 18234.913411458332,
+    "zifm_arch": "enc"
+  },
+  {
+    "model": "ZIFM deep",
+    "run_dir": "runs/zifm_arch/deep_meps",
+    "mean_rmse": 23879.043196912226,
+    "mean_mae": 7754.97216796875,
+    "zero_mass_error_pooled": 0.012668647845468062,
+    "positive_wasserstein": 3504.7792536867255,
+    "positive_tail_quantile_error": 19913.0615234375,
+    "zifm_arch": "deep"
+  }
+]

@@ -1,0 +1,15 @@
+# Canonical recovered positive-FM training recipe (MEPS).
+# Use with sample_gate=zifm at inference — do not use cascade low-res for zeros.
+velocity_init_checkpoint: runs/meps_zifm_resume/checkpoint.pt
+highres_backend: zifm
+zifm_hidden: 256
+log_positive: true
+tail_scale: 2.0
+zifm_condition_mode: x_only
+velocity_only: true
+velocity_lr: 0.0005
+lambda_low: 0.0
+lambda_high: 1.0
+epochs: 200
+batch_size: 512
+seed: 42

@@ -1,0 +1,31 @@
+# Dual-tail + ZIFM gate + recovered velocity recipe (no cascade low-res gate).
+dataset: meps
+seed: 42
+stage: "2"
+n_positive_bins: 4
+encoder: mlp
+hidden: 128
+h_dim: 128
+highres_backend: zifm
+zifm_hidden: 256
+log_positive: true
+tail_scale: 2.0
+zifm_condition_mode: x_only
+velocity_init_checkpoint: runs/meps_zifm_resume/checkpoint.pt
+velocity_only: true
+velocity_lr: 0.0005
+lambda_low: 0.0
+lambda_high: 1.0
+epochs: 200
+batch_size: 512
+run_dir: runs/zi_tabcascade/zifm_fm_dualtail_gate
+eval_run_dir: runs/zi_tabcascade/zifm_gate_dualtail_eval
+sample_gate: zifm
+zifm_gate_config: configs/meps_zifm_resume.yaml
+zifm_gate_checkpoint: runs/meps_zifm_resume/checkpoint.pt
+zifm_calibration: runs/meps_zifm_resume/gate_calibration.json
+tail_calibration: runs/zi_tabcascade/zifm_gate_control_2bin/tail_calibration.json
+device: cuda
+eval_k: 100
+k_values: [100, 200]
+sample_steps: 50

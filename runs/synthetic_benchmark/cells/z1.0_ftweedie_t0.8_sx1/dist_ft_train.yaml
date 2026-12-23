@@ -1,0 +1,20 @@
+batch_size: 256
+dataset: synthetic
+device: cuda
+epochs: 15
+hidden: 128
+init_run_dir: runs/synthetic_benchmark/cells/z1.0_ftweedie_t0.8_sx1/resume
+log_positive: true
+lr: 0.001
+method: zifm
+n_samples: 10000
+run_dir: runs/synthetic_benchmark/cells/z1.0_ftweedie_t0.8_sx1/dist_ft
+sample_steps: 50
+seed: 42
+synthetic_v2:
+  pos_family: tweedie
+  sigma_x_dependent: true
+  tail_heaviness: 0.8
+  zero_rate_scale: 1.0
+tail_scale: 1.0
+x_dim: 5

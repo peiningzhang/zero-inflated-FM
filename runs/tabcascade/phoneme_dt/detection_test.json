@@ -1,0 +1,12 @@
+{
+  "dataset": "phoneme",
+  "detection_split": "test",
+  "detection_score": 0.8884967452731789,
+  "detection_score_train_toy_example": 1.0,
+  "n_test": 1081,
+  "n_train": 3782,
+  "runtime_sec": {
+    "sample_test": 0.7182081911014393,
+    "eval": 7.590501053957269
+  }
+}

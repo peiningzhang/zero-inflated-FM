@@ -1,0 +1,26 @@
+{
+  "resume": {
+    "split": "val",
+    "gate_f1_threshold": 0.16,
+    "gate_f1_val": 0.4882943143812709,
+    "gate_shared_with": null
+  },
+  "cond_residual": {
+    "split": "val",
+    "gate_f1_threshold": 0.22,
+    "gate_f1_val": 0.47096774193548385,
+    "gate_shared_with": null
+  },
+  "dist_ft": {
+    "split": "val",
+    "gate_f1_threshold": 0.16,
+    "gate_f1_val": 0.4882943143812709,
+    "gate_shared_with": null
+  },
+  "hybrid": {
+    "split": "val",
+    "gate_f1_threshold": 0.22,
+    "gate_f1_val": 0.47096774193548385,
+    "gate_shared_with": "cond_residual"
+  }
+}

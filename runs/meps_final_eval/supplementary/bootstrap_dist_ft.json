@@ -1,0 +1,152 @@
+[
+  {
+    "mean_rmse": {
+      "point": NaN,
+      "boot_mean": 23081.56724404221,
+      "ci_low": 16970.910809210618,
+      "ci_high": 30907.029870887036,
+      "boot_std": 3860.077412957623
+    },
+    "positive_tail_quantile_error": {
+      "point": NaN,
+      "boot_mean": 4233.8425,
+      "ci_low": 619.2298990885419,
+      "ci_high": 10386.952050781249,
+      "boot_std": 2692.6338534592855
+    },
+    "positive_wasserstein": {
+      "point": NaN,
+      "boot_mean": 789.2628060683284,
+      "ci_low": 471.7039320959495,
+      "ci_high": 1360.864234604242,
+      "boot_std": 222.2746581995317
+    },
+    "gate_brier": {
+      "point": NaN,
+      "boot_mean": 0.11001854033382934,
+      "ci_low": 0.10198737461615441,
+      "ci_high": 0.1183487964462266,
+      "boot_std": 0.003989352357542003
+    }
+  },
+  {
+    "mean_rmse": {
+      "point": NaN,
+      "boot_mean": 23272.2570397189,
+      "ci_low": 17082.879901163167,
+      "ci_high": 30680.822054814773,
+      "boot_std": 3842.3137679576466
+    },
+    "positive_tail_quantile_error": {
+      "point": NaN,
+      "boot_mean": 4358.169334635416,
+      "ci_low": 723.3287109375002,
+      "ci_high": 10194.320084635416,
+      "boot_std": 2669.7137098079743
+    },
+    "positive_wasserstein": {
+      "point": NaN,
+      "boot_mean": 754.6402885937534,
+      "ci_low": 446.97023396765275,
+      "ci_high": 1297.4494180825072,
+      "boot_std": 220.73328298169872
+    },
+    "gate_brier": {
+      "point": NaN,
+      "boot_mean": 0.11022790938893266,
+      "ci_low": 0.10286711179324765,
+      "ci_high": 0.1183007493971888,
+      "boot_std": 0.003924724086867863
+    }
+  },
+  {
+    "mean_rmse": {
+      "point": NaN,
+      "boot_mean": 23378.40516744232,
+      "ci_low": 17457.581341673198,
+      "ci_high": 31209.32933498902,
+      "boot_std": 3935.9615065277108
+    },
+    "positive_tail_quantile_error": {
+      "point": NaN,
+      "boot_mean": 4282.005861979166,
+      "ci_low": 753.1934244791669,
+      "ci_high": 9596.986197916665,
+      "boot_std": 2517.3021632185523
+    },
+    "positive_wasserstein": {
+      "point": NaN,
+      "boot_mean": 741.7925231641569,
+      "ci_low": 430.38483602350254,
+      "ci_high": 1212.231267220555,
+      "boot_std": 214.09198662296512
+    },
+    "gate_brier": {
+      "point": NaN,
+      "boot_mean": 0.10982275193228327,
+      "ci_low": 0.10199338104074729,
+      "ci_high": 0.11804721035883656,
+      "boot_std": 0.0039953175721283846
+    }
+  },
+  {
+    "mean_rmse": {
+      "point": NaN,
+      "boot_mean": 23394.664510595227,
+      "ci_low": 16827.024954873756,
+      "ci_high": 32430.573572465833,
+      "boot_std": 4165.673168960513
+    },
+    "positive_tail_quantile_error": {
+      "point": NaN,
+      "boot_mean": 4098.816916666667,
+      "ci_low": 518.0545410156251,
+      "ci_high": 10646.815722656245,
+      "boot_std": 2869.548164318887
+    },
+    "positive_wasserstein": {
+      "point": NaN,
+      "boot_mean": 763.433394253078,
+      "ci_low": 426.0607156469044,
+      "ci_high": 1373.6677036776898,
+      "boot_std": 252.02718971257946
+    },
+    "gate_brier": {
+      "point": NaN,
+      "boot_mean": 0.1101504323830724,
+      "ci_low": 0.10169635032990974,
+      "ci_high": 0.1180396482864971,
+      "boot_std": 0.003995325511256389
+    }
+  },
+  {
+    "mean_rmse": {
+      "point": NaN,
+      "boot_mean": 23086.17561787729,
+      "ci_low": 17102.781300755305,
+      "ci_high": 30993.40714499729,
+      "boot_std": 3935.9500436388066
+    },
+    "positive_tail_quantile_error": {
+      "point": NaN,
+      "boot_mean": 4068.805936197917,
+      "ci_low": 703.5117513020834,
+      "ci_high": 9605.654085286458,
+      "boot_std": 2556.7984795618195
+    },
+    "positive_wasserstein": {
+      "point": NaN,
+      "boot_mean": 758.078815469516,
+      "ci_low": 454.26271052719227,
+      "ci_high": 1299.7766732942346,
+      "boot_std": 224.84529650207128
+    },
+    "gate_brier": {
+      "point": NaN,
+      "boot_mean": 0.11032584598170207,
+      "ci_low": 0.10181602099270494,
+      "ci_high": 0.11787467010413834,
+      "boot_std": 0.0039464783849978416
+    }
+  }
+]

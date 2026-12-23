@@ -1,0 +1,22 @@
+{
+  "dataset": "nmes",
+  "seed": 0,
+  "missing_mechanism": null,
+  "encoder": "dt",
+  "num_steps_train": 30000,
+  "n_train": 3083,
+  "n_cat_cols": 9,
+  "n_num_cols": 10,
+  "task": "regression",
+  "detection_score": 0.9966870049325809,
+  "detection_std": 0.0,
+  "runtime_sec": {
+    "preprocess": 0.12444270798005164,
+    "train": 518.2706391829997,
+    "sample": 0.6310832000453956,
+    "eval_detection": 22.62890150997555,
+    "total": 541.6550666010007
+  },
+  "config_path": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/tabcascade/nmes_dt/config_used.yaml",
+  "tabcascade_root": "/shared/healthinfolab/phz24002/Zero-inflated-FM/external/tabcascade"
+}

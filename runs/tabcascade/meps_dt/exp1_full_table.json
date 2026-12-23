@@ -1,0 +1,47 @@
+{
+  "experiment": "meps_exp1_full_table",
+  "dataset": "meps",
+  "encoder": "dt",
+  "num_steps_train": 30000,
+  "n_rows_total": 22431,
+  "n_train": 15701,
+  "n_val": 2243,
+  "n_test": 4487,
+  "target": "TOTEXP22",
+  "totexp22": {
+    "zero_mass_error": 0.0003821412648875866,
+    "subgroup_zero_mass_error": 0.0003821412648875866,
+    "positive_wasserstein": 634.1908415636377,
+    "tail_quantile_error": 987.883333333118,
+    "p0_true": 0.1503725877332654,
+    "p0_pred": 0.15075472899815298
+  },
+  "correlation_vs_train": {
+    "l2_norm_diff": 0.05402319769647386,
+    "avg_abs_diff": 0.005605009219856228,
+    "max_abs_diff": 0.021090179792900343
+  },
+  "correlation_train_vs_test_reference": {
+    "l2_norm_diff": 0.10546082904707126,
+    "avg_abs_diff": 0.009514459837489444
+  },
+  "similarity_marginals": {
+    "JD_max": 0.012370084227233997,
+    "WD_max": 0.0027475660711878775,
+    "JD_min": 0.00200416833199287,
+    "WD_min": 0.00040103574759277176,
+    "JD_avg": 0.0066984332705851465,
+    "WD_avg": 0.0015743009093903246
+  },
+  "runtime_sec": {
+    "preprocess": 0.3310459010535851,
+    "train": 480.6594270779751,
+    "generate": 2.2589732360793278,
+    "eval": 1.366541114053689,
+    "total": 484.6159873291617
+  },
+  "notes": {
+    "purpose": "Exp1 diagnostic: unconditional joint generation; TOTEXP22 marginals + correlation",
+    "gating": "Does not decide backbone alone; see AGENT_NOTES MEPS gating tree"
+  }
+}

@@ -1,0 +1,19 @@
+batch_size: 512
+dataset: meps
+device: cuda
+encoder: mlp
+epochs: 120
+eval_k: 100
+h_dim: 128
+hidden: 128
+k_values:
+- 100
+- 200
+lambda_high: 1.0
+lambda_low: 1.0
+lr: 0.001
+n_positive_bins: 1
+run_dir: runs/zi_tabcascade/meps_1b_2bin
+sample_steps: 50
+seed: 42
+stage: 1b

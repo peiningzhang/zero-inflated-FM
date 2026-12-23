@@ -1,0 +1,32 @@
+[
+  {
+    "dataset": "meps",
+    "n_test": 3365,
+    "test_seed_count": 5,
+    "npz_count": 6,
+    "native_sampler_max_abs_diff": 0.0,
+    "historical_score_deltas": {
+      "pinball_q90": 0.0,
+      "pinball_q99": 0.0,
+      "pinball_q95": 0.0,
+      "crps": 0.0
+    },
+    "checkpoint_unchanged": true,
+    "script_sha256_matches": true
+  },
+  {
+    "dataset": "fremtpl2",
+    "n_test": 101702,
+    "test_seed_count": 5,
+    "npz_count": 6,
+    "native_sampler_max_abs_diff": 0.0,
+    "historical_score_deltas": {
+      "pinball_q90": 0.0,
+      "pinball_q99": 0.0,
+      "pinball_q95": 0.0,
+      "crps": 0.0
+    },
+    "checkpoint_unchanged": true,
+    "script_sha256_matches": true
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "zero_mass_error": 0.0008915304606240682,
+  "subgroup_zero_mass_error": 0.009335290409036542,
+  "positive_wasserstein": 3310.1095949757896,
+  "tail_quantile_error": 21342.494140625,
+  "sampling_time_sec": 0.10624007997103035,
+  "nfe": 50.0,
+  "p0_true": 0.15780089153046062,
+  "p0_pred": 0.15690936106983655,
+  "method": "zifm"
+}

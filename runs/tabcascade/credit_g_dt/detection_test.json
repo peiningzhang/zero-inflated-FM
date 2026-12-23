@@ -1,0 +1,12 @@
+{
+  "dataset": "credit_g",
+  "detection_split": "test",
+  "detection_score": 0.7057499999999999,
+  "detection_score_train_toy_example": 0.9692040816326528,
+  "n_test": 200,
+  "n_train": 700,
+  "runtime_sec": {
+    "sample_test": 0.8523155900184065,
+    "eval": 0.8387936149956658
+  }
+}

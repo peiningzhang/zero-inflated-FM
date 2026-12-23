@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-06-10T05:12:19.100665+00:00",
+  "split_checks": [
+    {
+      "dataset": "meps",
+      "split_seed": 42,
+      "test_zero_rate": 0.15780089153046062,
+      "expected": 0.15780089153046062,
+      "ok": true
+    },
+    {
+      "dataset": "nmes",
+      "split_seed": 42,
+      "test_zero_rate": 0.14069591527987896,
+      "expected": 0.14069591527987896,
+      "ok": true
+    }
+  ],
+  "nmes_patch": {
+    "patched": true,
+    "removed_keys": [
+      "hybrid_calibration_path",
+      "hybrid_selection"
+    ],
+    "path": "runs/nmes_final_eval/final_candidates_eval.json"
+  },
+  "synthetic": {
+    "ok": true,
+    "issues": [],
+    "n_cells": 9,
+    "hybrid_posw_z075_lognormal": 0.26208200265879245,
+    "path": "runs/synthetic_benchmark/synthetic_benchmark_with_generative.json"
+  },
+  "all_ok": true
+}

@@ -1,0 +1,11 @@
+{
+  "zero_mass_error": 0.33899999999999997,
+  "subgroup_zero_mass_error": 0.339,
+  "positive_wasserstein": 0.7118200822330056,
+  "tail_quantile_error": 0.28993980089823407,
+  "sampling_time_sec": 0.0906052470090799,
+  "nfe": 50.0,
+  "p0_true": 0.49366666666666664,
+  "p0_pred": 0.15466666666666667,
+  "method": "vanilla_cfm"
+}

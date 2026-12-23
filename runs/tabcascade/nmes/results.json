@@ -1,0 +1,24 @@
+{
+  "dataset": "nmes",
+  "seed": 0,
+  "encoder": "gmm",
+  "n_train": 3083,
+  "n_cat_features": 9,
+  "n_num_features": 10,
+  "detection_score": 0.31404808721220556,
+  "detection_score_per_fold": null,
+  "runtime": {
+    "data_s": 0.22,
+    "train_s": 496.25,
+    "gen_s": 0.58,
+    "eval_s": 36.87,
+    "total_s": 534.01
+  },
+  "config": {
+    "encoder": "gmm",
+    "num_steps_train": 30000,
+    "k_max": 10,
+    "max_depth": 8,
+    "missing_mechanism": null
+  }
+}

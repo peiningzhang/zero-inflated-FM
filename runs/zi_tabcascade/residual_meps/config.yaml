@@ -1,0 +1,25 @@
+batch_size: 512
+dataset: meps
+delta_max: 2.0
+device: cuda
+dual_tail_config: configs/zi_tc_sweep/s2_dual_tail.yaml
+encoder: mlp
+epochs: 150
+eval_k: 100
+h_dim: 128
+hidden: 128
+k_values:
+- 100
+- 200
+lambda_high: 1.0
+lambda_low: 1.0
+lr: 0.001
+n_positive_bins: 4
+run_dir: runs/zi_tabcascade/residual_meps
+sample_steps: 50
+seed: 42
+stage: '2'
+z_base_proj_dim: 16
+zifm_calibration: runs/meps_zifm_resume/gate_calibration.json
+zifm_checkpoint: runs/meps_zifm_resume/checkpoint.pt
+zifm_config: configs/meps_zifm_resume.yaml

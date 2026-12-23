@@ -1,0 +1,24 @@
+dataset: meps
+seed: 42
+stage: "2"
+n_positive_bins: 4
+encoder: mlp
+hidden: 128
+h_dim: 128
+lr: 0.001
+epochs: 180
+batch_size: 512
+lambda_low: 1.0
+lambda_high: 1.5
+tail_scale: 2.0
+tail_weight_power: 1.0
+bucket_loss_weights: [1, 1, 2, 4]
+tail_oversample_frac: 0.25
+tail_replay_batch_frac: 0.15
+tail_top_frac: 0.1
+lowres_class_weights: true
+label_smoothing: 0.05
+run_dir: runs/zi_tabcascade/s2_shared_tail_cal
+device: cuda
+k_values: [50, 100, 200]
+sample_steps: 50

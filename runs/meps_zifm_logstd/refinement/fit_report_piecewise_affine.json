@@ -1,0 +1,32 @@
+{
+  "n_try": 15625,
+  "chosen": {
+    "K": 50.0,
+    "n_test": 3365.0,
+    "mean_rmse": 24839.725602349154,
+    "mean_mae": 9482.55078125,
+    "median_rmse": 25503.460471081173,
+    "median_mae": 7542.896484375,
+    "one_shot_rmse": 32177.381372635034,
+    "one_shot_mae": 11667.392578125,
+    "quantile_mae_q50": 7542.896484375,
+    "quantile_mae_q90": 16556.912109375,
+    "quantile_mae_q95": 26690.375,
+    "quantile_mae_q99": 66333.2890625,
+    "zero_mass_error_pooled": 0.0004754829123328197,
+    "subgroup_zero_mass_error": NaN,
+    "zero_mass_error_per_unit": 0.19921545319465087,
+    "zero_brier_per_unit": 0.10196493313521544,
+    "p0_true": 0.14294205052005943,
+    "p0_pred_sample": 0.1424665676077266,
+    "positive_wasserstein": 576.2633742304221,
+    "marginal_quantile_error": 376.63104248046875,
+    "positive_tail_quantile_error": 118.60091145833333,
+    "feasible": 1.0
+  },
+  "breakpoints": [
+    0.9073999693498767,
+    1.6519220834776338
+  ],
+  "method": "piecewise_affine"
+}

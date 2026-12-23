@@ -1,0 +1,13 @@
+{
+  "lambda_energy": 0.05,
+  "lambda_tail": 0.1,
+  "sample_k_penalty": 8,
+  "tail_quantiles": [
+    0.9,
+    0.95,
+    0.99
+  ],
+  "w_rmse": 0.4,
+  "w_pos_w": 0.3,
+  "w_tail": 0.3
+}

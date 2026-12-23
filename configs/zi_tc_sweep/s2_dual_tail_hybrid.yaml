@@ -1,0 +1,24 @@
+dataset: meps
+seed: 42
+stage: "2"
+n_positive_bins: 4
+encoder: mlp
+hidden: 128
+h_dim: 128
+lr: 0.001
+epochs: 180
+batch_size: 512
+lambda_low: 1.0
+lambda_high: 1.0
+lambda_mean: 0.25
+dual_tail_head: true
+tail_bin: 4
+hybrid_mean: true
+mean_blend_common: 0.12
+mean_blend_tail: 0.04
+tail_shape_scale: 1.0
+run_dir: runs/zi_tabcascade/s2_dual_tail_hybrid
+device: cuda
+eval_k: 100
+k_values: [100, 200]
+sample_steps: 50

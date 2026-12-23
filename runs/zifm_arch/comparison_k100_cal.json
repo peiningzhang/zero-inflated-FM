@@ -1,0 +1,32 @@
+[
+  {
+    "model": "meps_zifm_resume (ref)",
+    "run_dir": "runs/meps_zifm_resume",
+    "mean_rmse": 23730.939804398815,
+    "mean_mae": 9135.7412109375,
+    "zero_mass_error_pooled": 0.010873699851411595,
+    "positive_wasserstein": 692.2675043038612,
+    "positive_tail_quantile_error": 1032.6458333333333,
+    "zifm_arch": "-"
+  },
+  {
+    "model": "ZIFM enc",
+    "run_dir": "runs/zifm_arch/enc_meps",
+    "mean_rmse": 23773.7791694968,
+    "mean_mae": 7873.24560546875,
+    "zero_mass_error_pooled": 0.012490341753343237,
+    "positive_wasserstein": 3168.552485961598,
+    "positive_tail_quantile_error": 18234.913411458332,
+    "zifm_arch": "enc"
+  },
+  {
+    "model": "ZIFM deep",
+    "run_dir": "runs/zifm_arch/deep_meps",
+    "mean_rmse": 23879.043196912226,
+    "mean_mae": 7754.97216796875,
+    "zero_mass_error_pooled": 0.012668647845468062,
+    "positive_wasserstein": 3504.7792536867255,
+    "positive_tail_quantile_error": 19913.0615234375,
+    "zifm_arch": "deep"
+  }
+]

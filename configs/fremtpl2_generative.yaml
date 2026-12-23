@@ -1,0 +1,11 @@
+dataset: fremtpl2
+seed: 42
+hidden: 256
+batch_size: 2048
+run_dir: runs/fremtpl2_generative
+epochs_resume: 40
+epochs_cond: 40
+epochs_dist_ft: 15
+moment_epochs: 10
+tail_scale: 2.0
+sample_steps: 50

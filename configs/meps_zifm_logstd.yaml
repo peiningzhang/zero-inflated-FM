@@ -1,0 +1,19 @@
+# ZIFM baseline with standardized log positive transform:
+# z_raw = log1p(y / tail_scale); z = (z_raw - mu) / sigma (mu,sigma from train Y>0)
+dataset: meps
+method: zifm
+zifm_arch: baseline
+max_samples: null
+batch_size: 512
+epochs: 120
+lr: 0.001
+hidden: 256
+seed: 42
+sample_steps: 50
+log_positive: true
+log_standardize: true
+tail_scale: 2.0
+lambda_gate: 1.0
+lambda_cfm: 1.0
+device: cuda
+run_dir: runs/meps_zifm_logstd

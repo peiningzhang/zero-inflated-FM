@@ -1,0 +1,61 @@
+dataset: meps
+seed: 42
+seeds: [42, 142, 242, 342, 442]
+k_main: 200
+k_sweep: [100, 200, 500]
+
+hybrid:
+  w_dist: 0.4
+  blend_mode: draw_split
+  cond_steps: 50
+  dist_steps: 20
+  calibration_path: runs/branches/hybrid_conservative/hybrid_calibration.json
+
+candidates:
+  - id: resume
+    name: Original ZIFM resume
+    config: configs/meps_zifm_resume.yaml
+    run_dir: runs/meps_zifm_resume
+    sampler: zifm
+    k: 200
+    sample_steps: 50
+    gate_shared_with: null
+
+  - id: logstd
+    name: ZIFM logstd
+    config: configs/meps_zifm_logstd.yaml
+    run_dir: runs/meps_zifm_logstd
+    sampler: zifm
+    k: 200
+    sample_steps: 50
+    gate_shared_with: null
+
+  - id: cond_residual
+    name: cond_residual
+    config: configs/branches/cond_residual_meps.yaml
+    run_dir: runs/branches/cond_residual_meps
+    sampler: cond_residual
+    k: 200
+    sample_steps: 50
+    gate_shared_with: null
+
+  - id: dist_ft
+    name: dist_ft
+    config: configs/branches/dist_ft_meps.yaml
+    run_dir: runs/branches/dist_ft_meps
+    sampler: zifm
+    k: 200
+    sample_steps: 20
+    gate_shared_with: null
+
+  - id: hybrid
+    name: hybrid draw_split w=0.40
+    config: configs/branches/hybrid_conservative_meps.yaml
+    run_dir: runs/branches/hybrid_conservative
+    sampler: hybrid
+    k: 200
+    cond_steps: 50
+    dist_steps: 20
+    w_dist: 0.4
+    blend_mode: draw_split
+    gate_shared_with: cond_residual

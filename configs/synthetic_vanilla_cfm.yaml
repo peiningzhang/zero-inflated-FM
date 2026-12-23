@@ -1,0 +1,12 @@
+dataset: synthetic
+method: vanilla_cfm
+n_samples: 20000
+x_dim: 5
+batch_size: 256
+epochs: 80
+lr: 0.001
+hidden: 128
+seed: 42
+sample_steps: 50
+device: cuda
+run_dir: runs/synthetic_vanilla_cfm

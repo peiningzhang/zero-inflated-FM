@@ -1,0 +1,226 @@
+[
+  {
+    "model": "ZI-TC meps_1a (legacy)",
+    "K": 50,
+    "mean_rmse": 23695.64348145034,
+    "positive_wasserstein": 2213.4060059827484,
+    "positive_tail_quantile_error": 17716.768880208332,
+    "zero_mass_error_pooled": 0.002573551263001489
+  },
+  {
+    "model": "ZI-TC meps_1a (legacy)",
+    "K": 100,
+    "mean_rmse": 23620.14868708493,
+    "positive_wasserstein": 2192.716406745002,
+    "positive_tail_quantile_error": 17730.970703125,
+    "zero_mass_error_pooled": 0.0012184249628529042
+  },
+  {
+    "model": "ZI-TC meps_1a (legacy)",
+    "K": 200,
+    "mean_rmse": 23594.536316698406,
+    "positive_wasserstein": 2199.7452491737995,
+    "positive_tail_quantile_error": 17765.58203125,
+    "zero_mass_error_pooled": 0.0022065378900445742
+  },
+  {
+    "model": "ZI-TC meps_1b (legacy)",
+    "K": 50,
+    "mean_rmse": 23642.158953868828,
+    "positive_wasserstein": 1856.959967008052,
+    "positive_tail_quantile_error": 13568.963541666666,
+    "zero_mass_error_pooled": 0.0038038632986626963
+  },
+  {
+    "model": "ZI-TC meps_1b (legacy)",
+    "K": 100,
+    "mean_rmse": 23627.633990732123,
+    "positive_wasserstein": 1871.3561092721504,
+    "positive_tail_quantile_error": 13768.342447916666,
+    "zero_mass_error_pooled": 0.005423476968796415
+  },
+  {
+    "model": "ZI-TC meps_1b (legacy)",
+    "K": 200,
+    "mean_rmse": 23582.016198790127,
+    "positive_wasserstein": 1857.826067734188,
+    "positive_tail_quantile_error": 13424.172526041666,
+    "zero_mass_error_pooled": 0.004488855869242192
+  },
+  {
+    "model": "ZI-TC meps_2 (legacy)",
+    "K": 50,
+    "mean_rmse": 23697.567807688618,
+    "positive_wasserstein": 1286.7741042125567,
+    "positive_tail_quantile_error": 7686.945963541667,
+    "zero_mass_error_pooled": 0.006317979197622586
+  },
+  {
+    "model": "ZI-TC meps_2 (legacy)",
+    "K": 100,
+    "mean_rmse": 23633.470502657878,
+    "positive_wasserstein": 1314.9819446402043,
+    "positive_tail_quantile_error": 7732.661458333333,
+    "zero_mass_error_pooled": 0.005679049034175321
+  },
+  {
+    "model": "ZI-TC meps_2 (legacy)",
+    "K": 200,
+    "mean_rmse": 23498.840822474627,
+    "positive_wasserstein": 1345.495085262929,
+    "positive_tail_quantile_error": 7687.51171875,
+    "zero_mass_error_pooled": 0.005390787518573553
+  },
+  {
+    "model": "ZI-TC s2_shared_mlp",
+    "K": 50,
+    "mean_rmse": 23736.835846422327,
+    "positive_wasserstein": 1159.1217867205032,
+    "positive_tail_quantile_error": 7441.967447916667,
+    "zero_mass_error_pooled": 0.0027102526002971694
+  },
+  {
+    "model": "ZI-TC s2_shared_mlp",
+    "K": 100,
+    "mean_rmse": 23598.20874558067,
+    "positive_wasserstein": 1156.6765675940937,
+    "positive_tail_quantile_error": 7323.33984375,
+    "zero_mass_error_pooled": 0.0019346210995542512
+  },
+  {
+    "model": "ZI-TC s2_shared_mlp",
+    "K": 200,
+    "mean_rmse": 23547.81892235457,
+    "positive_wasserstein": 1163.3528807274254,
+    "positive_tail_quantile_error": 7379.190755208333,
+    "zero_mass_error_pooled": 0.002338781575037141
+  },
+  {
+    "model": "ZI-TC s2_shared_tail",
+    "K": 50,
+    "mean_rmse": 25348.401133010342,
+    "positive_wasserstein": 7214.910016711428,
+    "positive_tail_quantile_error": 31447.704427083332,
+    "zero_mass_error_pooled": 0.01993462109955424
+  },
+  {
+    "model": "ZI-TC s2_shared_tail",
+    "K": 100,
+    "mean_rmse": 25182.058374962122,
+    "positive_wasserstein": 7397.339851861263,
+    "positive_tail_quantile_error": 32163.526041666668,
+    "zero_mass_error_pooled": 0.020068350668647844
+  },
+  {
+    "model": "ZI-TC s2_shared_tail",
+    "K": 200,
+    "mean_rmse": 25025.992248060815,
+    "positive_wasserstein": 7362.736533354847,
+    "positive_tail_quantile_error": 32443.4375,
+    "zero_mass_error_pooled": 0.020297176820208013
+  },
+  {
+    "model": "ZI-TC s2_shared_tail_cal",
+    "K": 50,
+    "mean_rmse": 25167.562615398416,
+    "positive_wasserstein": 7728.642714203323,
+    "positive_tail_quantile_error": 34277.946614583336,
+    "zero_mass_error_pooled": 0.01812778603268947
+  },
+  {
+    "model": "ZI-TC s2_shared_tail_cal",
+    "K": 100,
+    "mean_rmse": 25023.375951298018,
+    "positive_wasserstein": 7788.98378739028,
+    "positive_tail_quantile_error": 33968.623697916664,
+    "zero_mass_error_pooled": 0.018502228826151573
+  },
+  {
+    "model": "ZI-TC s2_shared_tail_cal",
+    "K": 200,
+    "mean_rmse": 24980.6798946706,
+    "positive_wasserstein": 7750.943734569704,
+    "positive_tail_quantile_error": 34475.536458333336,
+    "zero_mass_error_pooled": 0.018777117384844
+  },
+  {
+    "model": "ZI-TC s1b_shared_tail",
+    "K": 50,
+    "mean_rmse": 25371.921488133295,
+    "positive_wasserstein": 6945.1812542743755,
+    "positive_tail_quantile_error": 27122.548177083332,
+    "zero_mass_error_pooled": 0.010234769687964329
+  },
+  {
+    "model": "ZI-TC s1b_shared_tail",
+    "K": 100,
+    "mean_rmse": 24981.137203898466,
+    "positive_wasserstein": 6759.22817260956,
+    "positive_tail_quantile_error": 26304.822916666668,
+    "zero_mass_error_pooled": 0.010534918276374428
+  },
+  {
+    "model": "ZI-TC s1b_shared_tail",
+    "K": 200,
+    "mean_rmse": 24740.33855871823,
+    "positive_wasserstein": 6745.630375874462,
+    "positive_tail_quantile_error": 26332.27734375,
+    "zero_mass_error_pooled": 0.009731054977711734
+  },
+  {
+    "model": "ZIFM resume (cal)",
+    "K": 50,
+    "mean_rmse": 23736.714515703305,
+    "positive_wasserstein": 705.7165098160224,
+    "positive_tail_quantile_error": 1160.6419270833333,
+    "zero_mass_error_pooled": 0.010252600297176812
+  },
+  {
+    "model": "ZIFM resume (cal)",
+    "K": 100,
+    "mean_rmse": 23730.939804398815,
+    "positive_wasserstein": 692.2675043038612,
+    "positive_tail_quantile_error": 1032.6458333333333,
+    "zero_mass_error_pooled": 0.010873699851411595
+  },
+  {
+    "model": "ZIFM resume (cal)",
+    "K": 200,
+    "mean_rmse": 23563.035458106835,
+    "positive_wasserstein": 695.933445188206,
+    "positive_tail_quantile_error": 1112.47265625,
+    "zero_mass_error_pooled": 0.011213967310549772
+  },
+  {
+    "model": "ZIFM resume (cal)",
+    "K": 500,
+    "mean_rmse": 23601.700277734228,
+    "positive_wasserstein": 701.6399942460946,
+    "positive_tail_quantile_error": 1346.22265625,
+    "zero_mass_error_pooled": 0.011444279346210978
+  },
+  {
+    "model": "ZIFM e120_tail20",
+    "K": 20,
+    "mean_rmse": 24589.89971512694,
+    "positive_wasserstein": 1073.8539756922692,
+    "positive_tail_quantile_error": 9590.472005208334,
+    "zero_mass_error_pooled": 0.0063744427934621095
+  },
+  {
+    "model": "ZIFM e120_tail20",
+    "K": 50,
+    "mean_rmse": 23881.661583734076,
+    "positive_wasserstein": 944.3349825129994,
+    "positive_tail_quantile_error": 8014.118489583333,
+    "zero_mass_error_pooled": 0.0066329866270430915
+  },
+  {
+    "model": "ZIFM e120_tail20",
+    "K": 100,
+    "mean_rmse": 23801.196608574115,
+    "positive_wasserstein": 952.9820672471757,
+    "positive_tail_quantile_error": 8114.8359375,
+    "zero_mass_error_pooled": 0.006145616641901913
+  }
+]

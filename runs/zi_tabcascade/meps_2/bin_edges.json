@@ -1,0 +1,10 @@
+{
+  "stage": "2",
+  "n_positive_bins": 4,
+  "log_edges": [
+    6.530148267745972,
+    7.804251194000244,
+    8.977146625518799
+  ],
+  "discretization": "quantile"
+}

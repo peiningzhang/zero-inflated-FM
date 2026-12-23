@@ -1,0 +1,15 @@
+dataset: fremtpl2
+seed: 42
+parquet_path: data/fremtpl2/fremtpl2_policy_claims.parquet
+expected_test_zero_rate: 0.9630194096477945
+k: 200
+eval_seed: 42
+calibrate: true
+run_dir: runs/fremtpl2_baselines
+models:
+  - tweedie
+  - two_part_gamma
+  - two_part_lognormal
+  - two_part_xgb
+  - two_part_lgbm
+  - super_learner_cv

@@ -1,0 +1,22 @@
+{
+  "method": "piecewise_affine",
+  "a": 1.0,
+  "b": 0.0,
+  "breakpoints": [
+    0.9073999693498767,
+    1.6519220834776338
+  ],
+  "segment_a": [
+    1.0,
+    1.08,
+    1.0
+  ],
+  "segment_b": [
+    0.0,
+    -0.125,
+    0.0
+  ],
+  "sample_quantiles": null,
+  "target_quantiles": null,
+  "match_levels": null
+}

@@ -1,0 +1,22 @@
+batch_size: 256
+branch: cond_residual
+dataset: synthetic
+device: cuda
+epochs: 40
+hidden: 128
+lambda_cfm: 1.0
+lambda_gate: 1.0
+lr: 0.001
+method: zifm
+moment_epochs: 10
+n_samples: 10000
+run_dir: runs/synthetic_benchmark/cells/z1.25_flognormal_t0.8_sx1/cond_residual
+sample_steps: 50
+seed: 42
+synthetic_v2:
+  pos_family: lognormal
+  sigma_x_dependent: true
+  tail_heaviness: 0.8
+  zero_rate_scale: 1.25
+tail_scale: 1.0
+x_dim: 5

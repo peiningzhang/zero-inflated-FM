@@ -1,0 +1,16 @@
+batch_size: 512
+branch: cond_residual
+dataset: meps
+device: cuda
+epochs: 120
+hidden: 256
+lambda_cfm: 1.0
+lambda_gate: 1.0
+lr: 0.001
+max_samples: null
+method: zifm
+moment_epochs: 20
+run_dir: runs/branches/cond_residual_meps
+sample_steps: 50
+seed: 42
+tail_scale: 2.0

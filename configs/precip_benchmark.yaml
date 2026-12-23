@@ -1,0 +1,12 @@
+dataset: precip
+seed: 42
+k: 200
+seeds: [42, 142, 242]
+run_dir: runs/precip_benchmark
+baselines:
+  - tweedie
+  - two_part_lognormal
+  - two_part_gamma
+  - two_part_xgb
+zifm_run_dir: runs/precip_zifm
+vanilla_run_dir: runs/precip_vanilla_cfm

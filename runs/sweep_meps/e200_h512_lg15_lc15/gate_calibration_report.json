@@ -1,0 +1,11 @@
+{
+  "chosen_method": "isotonic",
+  "brier": {
+    "none": 0.10446428507566452,
+    "temperature": 0.10455429553985596,
+    "isotonic": 0.10197069495916367
+  },
+  "temperature": null,
+  "n_val": 3365,
+  "val_zero_rate": 0.14294205605983734
+}

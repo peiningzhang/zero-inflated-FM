@@ -1,0 +1,19 @@
+dataset: meps
+seed: 42
+stage: "2"
+n_positive_bins: 4
+encoder: mlp
+hidden: 128
+h_dim: 128
+lr: 0.001
+epochs: 180
+batch_size: 512
+lambda_low: 1.0
+lambda_high: 1.0
+# Light bucket weights for positive bins B=1..4 (no replay/oversample/tail_scale)
+bucket_loss_weights: [1.0, 1.2, 1.5, 2.0]
+run_dir: runs/zi_tabcascade/s2_light_w
+device: cuda
+eval_k: 100
+k_values: [50, 100, 200]
+sample_steps: 50

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets (see data/README.md for sources)
+/data/*
+!/data/README.md
+
+# Third-party clones (see external_patches/README.md)
+/external/
+
+# Runs: keep only configs, metrics, summaries and the scripts used
+/runs/**
+!/runs/**/
+!/runs/**/*.json
+!/runs/**/*.md
+!/runs/**/*.yaml
+!/runs/**/*.py
+!/runs/**/*.sh
+
+# Local secrets
+.env
+*.pem
+*.key

@@ -1,0 +1,10 @@
+dataset: nmes
+seed: 42
+hidden: 256
+batch_size: 256
+run_dir: runs/nmes_generative
+epochs_resume: 80
+epochs_cond: 80
+epochs_dist_ft: 25
+tail_scale: 2.0
+sample_steps: 50

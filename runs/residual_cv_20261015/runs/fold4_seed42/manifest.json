@@ -1,0 +1,63 @@
+{
+  "name": "fold4_seed42",
+  "fold": "4",
+  "train_seed": 42,
+  "k": 1000,
+  "n_folds": 5,
+  "fold_seed": 20261015,
+  "val_frac": 0.15,
+  "config": {
+    "branch": "cond_residual",
+    "dataset": "meps",
+    "method": "zifm",
+    "max_samples": null,
+    "batch_size": 512,
+    "moment_epochs": 20,
+    "epochs": 120,
+    "lr": 0.001,
+    "hidden": 256,
+    "tail_scale": 2.0,
+    "lambda_gate": 1.0,
+    "lambda_cfm": 1.0,
+    "seed": 42,
+    "sample_steps": 50,
+    "device": "cuda",
+    "run_dir": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/residual_cv_20261015/runs/fold4_seed42"
+  },
+  "config_sha256": "2a6a675b66e484852bd09a06036344d7f596dae35e70fb563335cf93e4a6e6a1",
+  "script_sha256": "5b9d7b91395c3d366cd616f833a0304fd6f05d9d268c7d82c207286308a1f0e7",
+  "eval_script_sha256": "ee42b5c036198402326e6bea40ffc132b5d9b78e0e2be4f08a8058122e6de134",
+  "checkpoint_sha256": "afa70748138a29693a39d6879d48c3c5be28d936e5618a140aca6e356488062b",
+  "train_sec": 32.23361451178789,
+  "split_hashes": {
+    "train": {
+      "x": "3e6d51729af069695e5847ae61c8d76007b00732473488ae74b834f6bd5861a0",
+      "y": "979363ef3fc8e5f51bac798ebf146e39c0da450836b7ccaeb9e97f0e23e6d1c5",
+      "n": 14580,
+      "n_positive": 12343
+    },
+    "val": {
+      "x": "ffdbd0dccce865ff61b2b5f0431668c0097637f9baec0ff16caba6b4867b4e0f",
+      "y": "ff7ac9c5976a17dfeab8bb010ee7c815d15712ce9d1da715e113f9f0dfdee224",
+      "n": 3365,
+      "n_positive": 2884
+    },
+    "test": {
+      "x": "d2361e4120214f1bdcf8519fb46766c2a9d7c6da823566f96f8c0abb2b67f8eb",
+      "y": "efa464ca60754e99e6d250ce6db85fb5d4ceed369b432919bd298b09ad160cc6",
+      "n": 4486,
+      "n_positive": 3814
+    }
+  },
+  "residual_fit": {
+    "n": 12343,
+    "mean": -0.015400792472064495,
+    "std_mle": 0.9006506204605103
+  },
+  "scale": 2.0,
+  "r_tail_scale": 1.0,
+  "gate_calibration": "isotonic",
+  "host": "gpu39.storrs.hpc.uconn.edu",
+  "torch": "2.12.0+cu130",
+  "gpu": "NVIDIA A100-PCIE-40GB"
+}

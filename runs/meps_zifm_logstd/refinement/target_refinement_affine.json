@@ -1,0 +1,11 @@
+{
+  "method": "affine",
+  "a": 1.0125,
+  "b": -0.024999999999999967,
+  "breakpoints": null,
+  "segment_a": null,
+  "segment_b": null,
+  "sample_quantiles": null,
+  "target_quantiles": null,
+  "match_levels": null
+}

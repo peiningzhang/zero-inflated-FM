@@ -1,0 +1,10 @@
+[
+  {
+    "method": "quantile_match",
+    "mean_rmse": 24879.983279737145,
+    "mean_mae": 9369.76171875,
+    "zero_mass_error_pooled": 0.0011649331352154568,
+    "positive_wasserstein": 1865.168461413351,
+    "positive_tail_quantile_error": 0.2864583333333333
+  }
+]

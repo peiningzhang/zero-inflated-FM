@@ -1,0 +1,12 @@
+branch: hybrid_conservative
+dataset: nmes
+cond_config: configs/branches/cond_residual_nmes.yaml
+dist_config: configs/branches/dist_ft_nmes.yaml
+cond_run_dir: runs/branches/cond_residual_nmes
+dist_run_dir: runs/branches/dist_ft_nmes
+k: 200
+cond_steps: 50
+dist_steps: 20
+r_tail_scale: 1.0
+blend_mode: draw_split
+seed: 42

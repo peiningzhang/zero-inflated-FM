@@ -1,0 +1,14 @@
+dataset: nmes
+seed: 42
+expected_test_zero_rate: 0.14069591527987896
+k: 200
+eval_seed: 42
+calibrate: true
+run_dir: runs/nmes_baselines
+models:
+  - tweedie
+  - two_part_gamma
+  - two_part_lognormal
+  - two_part_xgb
+  - two_part_lgbm
+  - super_learner_cv

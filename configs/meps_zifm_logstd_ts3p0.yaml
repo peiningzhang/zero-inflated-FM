@@ -1,0 +1,16 @@
+dataset: meps
+method: zifm
+zifm_arch: baseline
+batch_size: 512
+epochs: 120
+lr: 0.001
+hidden: 256
+seed: 42
+sample_steps: 50
+log_positive: true
+log_standardize: true
+tail_scale: 3.0
+lambda_gate: 1.0
+lambda_cfm: 1.0
+device: cuda
+run_dir: runs/meps_zifm_logstd_ts3p0

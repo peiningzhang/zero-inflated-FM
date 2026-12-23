@@ -1,0 +1,11 @@
+dataset: meps
+seed: 42
+stage: "1b"
+n_positive_bins: 4
+hidden: 128
+lr: 0.001
+epochs: 120
+batch_size: 512
+run_dir: runs/zi_tabcascade/meps_1b
+device: cuda
+eval_k: 50

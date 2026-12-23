@@ -1,0 +1,32 @@
+n_samples: 10000
+x_dim: 5
+seed: 42
+k: 200
+eval_seed: 42
+epochs_resume: 40
+epochs_cond: 40
+epochs_dist_ft: 15
+hidden: 128
+run_dir: runs/synthetic_benchmark
+w_dist_hybrid: 0.4
+dist_steps_hybrid: 20
+blend_mode_hybrid: draw_split
+pilot_cells:
+  - {zero_rate_scale: 0.75, pos_family: lognormal, tail_heaviness: 0.8, sigma_x_dependent: true}
+  - {zero_rate_scale: 1.0, pos_family: lognormal, tail_heaviness: 0.8, sigma_x_dependent: true}
+  - {zero_rate_scale: 1.25, pos_family: lognormal, tail_heaviness: 0.8, sigma_x_dependent: true}
+  - {zero_rate_scale: 0.75, pos_family: gamma, tail_heaviness: 0.8, sigma_x_dependent: true}
+  - {zero_rate_scale: 1.0, pos_family: gamma, tail_heaviness: 0.8, sigma_x_dependent: true}
+  - {zero_rate_scale: 1.25, pos_family: gamma, tail_heaviness: 0.8, sigma_x_dependent: true}
+  - {zero_rate_scale: 0.75, pos_family: tweedie, tail_heaviness: 0.8, sigma_x_dependent: true}
+  - {zero_rate_scale: 1.0, pos_family: tweedie, tail_heaviness: 0.8, sigma_x_dependent: true}
+  - {zero_rate_scale: 1.25, pos_family: tweedie, tail_heaviness: 0.8, sigma_x_dependent: true}
+baselines:
+  - tweedie
+  - two_part_lognormal
+  - two_part_gamma
+generative:
+  - resume
+  - cond_residual
+  - dist_ft
+  - hybrid

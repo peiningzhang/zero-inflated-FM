@@ -1,0 +1,15 @@
+batch_size: 256
+branch: cond_residual
+dataset: nmes
+device: cuda
+epochs: 80
+hidden: 256
+lambda_cfm: 1.0
+lambda_gate: 1.0
+lr: 0.001
+method: zifm
+moment_epochs: 20
+run_dir: runs/branches/cond_residual_nmes
+sample_steps: 50
+seed: 42
+tail_scale: 2.0

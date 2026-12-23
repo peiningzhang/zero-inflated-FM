@@ -1,0 +1,16 @@
+branch: hybrid_conservative
+dataset: fremtpl2
+cond_config: configs/branches/cond_residual_fremtpl2.yaml
+dist_config: configs/branches/dist_ft_fremtpl2.yaml
+cond_run_dir: runs/branches/cond_residual_fremtpl2
+dist_run_dir: runs/branches/dist_ft_fremtpl2
+k: 200
+cond_steps: 50
+dist_steps: 20
+r_tail_scale: 1.0
+blend_mode: draw_split
+seed: 42
+w_dist_grid: [0.0, 0.025, 0.05, 0.10, 0.15, 0.20]
+rmse_slack: 0.01
+max_zero_pooled: 0.01
+max_w_dist: 0.20

@@ -1,0 +1,22 @@
+{
+  "dataset": "credit_g",
+  "seed": 0,
+  "missing_mechanism": null,
+  "encoder": "dt",
+  "num_steps_train": 500,
+  "n_train": 700,
+  "n_cat_cols": 14,
+  "n_num_cols": 7,
+  "task": "bin_class",
+  "detection_score": 0.007061224489795848,
+  "detection_std": 0.0,
+  "runtime_sec": {
+    "preprocess": 0.5468904239824042,
+    "train": 14.841668442008086,
+    "sample": 0.5837380329612643,
+    "eval_detection": 176.62854169902857,
+    "total": 192.60083859798033
+  },
+  "config_path": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/tabcascade/credit_g_smoke/config_used.yaml",
+  "tabcascade_root": "/shared/healthinfolab/phz24002/Zero-inflated-FM/external/tabcascade"
+}

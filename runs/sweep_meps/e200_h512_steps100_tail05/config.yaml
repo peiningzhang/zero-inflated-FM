@@ -1,0 +1,16 @@
+batch_size: 512
+dataset: meps
+device: cuda
+epochs: 200
+hidden: 512
+id: e200_h512_steps100_tail05
+lambda_cfm: 1.0
+lambda_gate: 1.5
+log_positive: true
+lr: 0.0005
+max_samples: null
+method: zifm
+run_dir: runs/sweep_meps/e200_h512_steps100_tail05
+sample_steps: 100
+seed: 42
+tail_scale: 0.5

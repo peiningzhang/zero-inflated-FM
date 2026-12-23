@@ -1,0 +1,12 @@
+body_config: configs/meps_zifm_logstd.yaml
+body_run_dir: runs/meps_zifm_logstd
+branch: body_tail
+dataset: meps
+device: cuda
+hidden: 128
+k_tune: 50
+run_dir: runs/branches/body_tail_meps
+sample_steps: 50
+seed: 42
+tail_epochs: 30
+tail_quantile_level: 0.9

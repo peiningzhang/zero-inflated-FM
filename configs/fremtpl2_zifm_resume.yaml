@@ -1,0 +1,14 @@
+dataset: fremtpl2
+method: zifm
+batch_size: 2048
+epochs: 40
+lr: 0.001
+hidden: 256
+seed: 42
+sample_steps: 50
+log_positive: true
+tail_scale: 2.0
+lambda_gate: 1.0
+lambda_cfm: 1.0
+device: cuda
+run_dir: runs/fremtpl2_zifm_resume

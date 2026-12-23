@@ -1,0 +1,24 @@
+{
+  "dataset": "phoneme",
+  "seed": 0,
+  "missing_mechanism": null,
+  "encoder": "dt",
+  "num_steps_train": 30000,
+  "detection_split": "test",
+  "n_train": 3782,
+  "n_test": 1081,
+  "n_cat_cols": 1,
+  "n_num_cols": 5,
+  "task": "bin_class",
+  "detection_score": 0.8884967452731789,
+  "detection_std": 0.0,
+  "runtime_sec": {
+    "preprocess": 0.1919522499665618,
+    "train": 476.4070484020049,
+    "sample": 0.4720715079456568,
+    "eval_detection": 3.468235849053599,
+    "total": 480.5393080089707
+  },
+  "config_path": "/shared/healthinfolab/phz24002/Zero-inflated-FM/runs/tabcascade/phoneme_dt/config_used.yaml",
+  "tabcascade_root": "/shared/healthinfolab/phz24002/Zero-inflated-FM/external/tabcascade"
+}

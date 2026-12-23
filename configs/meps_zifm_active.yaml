@@ -1,0 +1,6 @@
+# Active ZIFM branch (SDPM target-space refinement baseline)
+dataset: meps
+method: zifm
+zifm_arch: baseline
+active_run_dir: runs/meps_zifm_logstd
+config: configs/meps_zifm_logstd.yaml
